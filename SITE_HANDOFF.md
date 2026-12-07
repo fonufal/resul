@@ -23,3 +23,5 @@ Dados, Atlas, repositório, DOI, OAI-PMH, indicadores e produtos editoriais não
 - Vincular a sigla da instituição ao portal oficial na filiação (campo `institution_url`) e nas menções biográficas pertinentes, preservando o nome sem hiperlink.
 
 - Denominação pública do diretório: Equipe / Equipo / Team. Manter o slug histórico `pesquisadores/` em todas as línguas e os endereços individuais; não confundir diretório público com equipe formal submetida ao CNPq.
+
+- Fotografias de enquadramento fechado: por orientação da coordenação de 07.12.2026, ampliar automaticamente a área de composição e reduzir a escala do sujeito para manter cabeça, rosto, cabelos, acessórios e demais elementos relevantes. Completar somente as regiões periféricas indispensáveis; não regenerar nem substituir a fisionomia. Conservar o original e cotejar o resultado com ele; registrar expansão assistida por IA e aprovação quando houver. Não publicar resultado que altere a identidade. O retrato de Jo-Anne constitui composição individual expressamente aprovada; não usar como substituto da matriz gráfica canônica.

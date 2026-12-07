@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Retrato aprovado de Jo-Anne S. Ferreira
+- Composição assistida por IA a partir da fotografia fornecida pela pesquisadora, expressamente aprovada pela coordenação. WebP 800 × 1000, 4:5; mesmo arquivo nas galerias e perfis PT/ES/EN, alt trilíngue no perfil. Preservada a aparência cromática da versão aprovada, sem filtros posteriores. Arquivo de origem preservado; nenhuma afirmação de reconstrução fiel pixel a pixel. Validação estática pontual; conferência do Pages e suíte integral pendentes.
+
 ## 07.12.2026 · Perfil de Jo-Anne S. Ferreira
 - Biografias trilíngues fornecidas pela pesquisadora, sintetizadas dentro do limite editorial; afiliação, cinco links acadêmicos e ORCID incorporados ao perfil e biografias aos índices. Função de pesquisadora explicitada, sem alterar a liderança de E3 prevista na proposta. Fotografia recebida (313 × 229 px), não publicada: recorte fechado incompatível com o tratamento Fenda sem perda facial; aguarda solução visual ou imagem alternativa. Validação estática pontual; suíte integral pendente.
 

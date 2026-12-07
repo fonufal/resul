@@ -173,7 +173,17 @@
         },
         "url": "https://westindiesstaugustine.academia.edu/JoAnneSFerreira"
       }
-    ]
+    ],
+    "photo": "portraits/joanne-fenda-aprovado.webp",
+    "photo_alt": {
+      "pt": "Retrato em preto e branco de Jo-Anne S. Ferreira.",
+      "es": "Retrato en blanco y negro de Jo-Anne S. Ferreira.",
+      "en": "Black-and-white portrait of Jo-Anne S. Ferreira."
+    },
+    "photo_credit": "Fotografia fornecida por Jo-Anne S. Ferreira em 07.12.2026 para o diretório do RESUL; composição e expansão assistidas por IA, aprovadas expressamente pela coordenação em 07.12.2026. Derivação WebP 800 × 1000, mantendo a composição aprovada.",
+    "photo_treatment": "fenda-approved",
+    "photo_width": 800,
+    "photo_height": 1000
   },
   "alicia": {
     "institution": "https://letras.filo.uba.ar/docentes/alicia-eugenia-carrizo",
