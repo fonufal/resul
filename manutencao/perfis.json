@@ -2,13 +2,13 @@
   "miguel": {
     "institution": "https://fale.ufal.br/pesquisa/grupos/fonufal",
     "orcid": "0000-0002-0866-0535",
-    "photo": "portraits/miguel.webp",
+    "photo": "portraits/miguel-fenda-aprovado.webp",
     "photo_alt": {
       "pt": "Retrato em preto e branco de Miguel Oliveira Jr.",
       "es": "Retrato en blanco y negro de Miguel Oliveira Jr.",
       "en": "Black-and-white portrait of Miguel Oliveira Jr."
     },
-    "photo_credit": "Fotografia fornecida e autorizada pelo pesquisador para publicação no RESUL, 07.12.2026.",
+    "photo_credit": "Composição de retrato assistida por IA, selecionada e fornecida pelo pesquisador em 07.12.2026 para publicação no RESUL; versão web redimensionada sem alteração compositiva.",
     "bio": {
       "pt": [
         "Professor associado de Linguística da UFAL e bolsista de produtividade em pesquisa do CNPq. Coordena o fonUFAL, o LAPELC² e o LabFon. É editor-chefe de Cadernos de Linguística e membro do Comitê Executivo do CIPL. Atua em prosódia, fonética experimental e documentação linguística."
@@ -54,10 +54,11 @@
         "url": "https://cadernos.abralin.org/"
       }
     ],
-    "photo_mask": "polygon(0.00% 77.08%,3.54% 73.54%,7.29% 71.88%,10.83% 70.00%,15.21% 69.38%,18.96% 68.33%,22.92% 67.71%,27.08% 67.08%,31.46% 65.83%,35.42% 65.21%,36.25% 57.08%,35.42% 54.58%,33.54% 51.46%,32.08% 51.67%,31.04% 50.42%,30.63% 47.50%,30.42% 42.71%,31.04% 38.33%,32.50% 37.71%,32.50% 33.75%,32.50% 30.42%,32.29% 27.50%,32.50% 24.17%,33.54% 21.04%,34.79% 18.54%,36.25% 16.88%,37.92% 14.58%,39.58% 12.08%,42.08% 10.00%,44.38% 8.75%,46.88% 8.13%,49.17% 7.71%,51.46% 8.13%,54.17% 8.75%,56.67% 10.21%,58.33% 11.88%,60.21% 13.75%,61.88% 15.21%,63.96% 17.71%,65.63% 20.21%,66.67% 22.92%,67.08% 26.04%,66.88% 29.17%,66.67% 32.92%,66.67% 36.88%,67.71% 37.71%,68.13% 39.79%,67.71% 43.54%,66.67% 47.08%,65.42% 51.25%,63.54% 54.58%,63.33% 62.50%,64.38% 65.63%,68.75% 66.25%,74.17% 66.88%,79.17% 67.92%,84.58% 69.79%,89.58% 71.25%,94.17% 73.54%,96.88% 76.67%,98.54% 81.67%,100.00% 86.04%,100.00% 100.00%,0.00% 100.00%)",
-    "photo_treatment": "fenda",
+    "photo_treatment": "fenda-approved",
     "personal_url": "https://fonufal.github.io/fonUFAL/miguel/",
-    "inline_links": true
+    "inline_links": true,
+    "photo_width": 480,
+    "photo_height": 600
   },
   "cleber": {
     "institution": "https://www.ufpe.br/dep-letras/corpo-docente",

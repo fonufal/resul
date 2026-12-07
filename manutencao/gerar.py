@@ -101,11 +101,13 @@ def diagram():return str(home.select_one('.matrix.desktop')).replace('matrix des
 def portrait(initial,id,lang,cur):
  p=profiles.get(id,{})
  if not p.get('photo'): return f'<div class="portrait" aria-hidden="true"><span class="initial">{E(initial)}</span></div>'
+ if p.get('photo_treatment')!='fenda-approved':
+  raise ValueError(f'Retrato {id}: adotar o padrão Fenda aprovado antes de publicar')
+ w,h=int(p['photo_width']),int(p['photo_height'])
+ if w*5!=h*4: raise ValueError(f'Retrato {id}: proporção 4:5 obrigatória')
  src=os.path.relpath(assets/p['photo'],(out/lang/slugs[cur]/'index.html').parent).replace(os.sep,'/')
  alt='' if cur=='pesquisadores' else p.get('photo_alt',{}).get(lang,'')
- mask=p.get('photo_mask')
- masked=' class="portrait-subject--masked" style="--portrait-mask:'+E(mask)+'"' if mask else ''
- return f'<div class="portrait portrait--fenda"><img{masked} src="{E(src)}" alt="{E(alt)}" width="480" height="480" decoding="async" loading="lazy"><span class="portrait-accent" aria-hidden="true"></span></div>'
+ return f'<div class="portrait portrait--approved"><img src="{E(src)}" alt="{E(alt)}" width="{w}" height="{h}" decoding="async" loading="lazy"></div>'
 def profile_bio(id,lang):
  record=profiles.get(id,{})
  paras=record.get('bio',{}).get(lang,[])

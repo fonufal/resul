@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Retrato Fenda — modelo aprovado
+- Substituído o tratamento anterior pela composição exata escolhida pelo coordenador, otimizada para WebP (480 × 600 px), sem novos filtros ou máscaras. Atualizados galeria, perfis trilíngues, catálogo e gerador. Documentado o padrão de enquadramento, contraste, cores e geometria para todos os retratos futuros.
+
 ## 07.12.2026 · Links integrados aos perfis
 - Links de atuação inseridos nas menções do texto biográfico; página pessoal vinculada ao nome e ORCID à filiação. Eliminada a linha redundante de links no perfil de Miguel nas três línguas; regra registrada no catálogo e no gerador.
 
