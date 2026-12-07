@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Página pessoal e ORCID nos perfis
+- Nome sem hiperlink; página pessoal e ORCID reunidos em uma linha discreta ao final do perfil de Miguel, nas três línguas. Links institucionais mantidos no texto biográfico. Gerador e documentação atualizados.
+
 ## 07.12.2026 · Retrato Fenda — modelo aprovado
 - Substituído o tratamento anterior pela composição exata escolhida pelo coordenador, otimizada para WebP (480 × 600 px), sem novos filtros ou máscaras. Atualizados galeria, perfis trilíngues, catálogo e gerador. Documentado o padrão de enquadramento, contraste, cores e geometria para todos os retratos futuros.
 
