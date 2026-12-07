@@ -15,3 +15,9 @@ Proposta científica usada como fonte de equipe e eixos; confirmação da aprova
 
 ## Procedimento pós-publicação
 Rode `manutencao/testar.cjs` sobre `https://fonufal.github.io/resul/`, confira a execução do Pages e registre qualquer limitação observada de plataforma ou navegador. Não considere HTTP 200, por si só, evidência de renderização.
+
+## Publicação verificada em 07/12/2026
+- [GitHub Pages](https://fonufal.github.io/resul/) está em HTTPS, usando `main:/docs`. [Build e deploy 47819387665](https://github.com/fonufal/resul/actions/runs/47819387665) concluíram com sucesso.
+- Implantação inicial `abbd5c689d6b47b85ecd3b581d334e45a7fe1c45`, preservada em `baseline/fenda-06`. Revisão editorial servida `6d47a02ab3c22a0c8988bc908fe84ceb567cf27e`.
+- Acesso anônimo por HTTPS: 83 páginas/recursos com HTTP 200 e SHA-256 idêntico aos arquivos revisados. Não se conta `.nojekyll` como recurso navegável.
+- Safari real no macOS: abertura da raiz e redirecionamento a PT, navegação no diretório e abertura direta de perfil com nome, conteúdo, afiliação e rodapé. Não realizado em Safari/iPhone físico. A cobertura de tamanhos móveis pré-publicação é emulação Chromium.
