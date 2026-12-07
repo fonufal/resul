@@ -119,7 +119,61 @@
   },
   "joanne": {
     "institution": "https://uwischolar.sta.uwi.edu/scholar/9aa692db-b7da-384b-bb93-acb2666752bc",
-    "orcid": "0000-0001-5646-0901"
+    "orcid": "0000-0001-5646-0901",
+    "institution_url": "https://sta.uwi.edu/",
+    "bio": {
+      "pt": [
+        "Professora sênior de Linguística na UWI St. Augustine, membro da SIL Global (Américas), ex-presidente da Society for Caribbean Linguistics (SCL) e membro do Comitê Executivo do CIPL. Pesquisa (socio)fonética e linguística de herança, com foco nos crioulos relacionados ao francês e no português no sul do Caribe."
+      ],
+      "es": [
+        "Profesora titular (Senior Lecturer) de Lingüística en UWI St. Augustine, miembro de SIL Global (Américas), expresidenta de la Society for Caribbean Linguistics (SCL) y miembro del Comité Ejecutivo del CIPL. Investiga (socio)fonética y lingüística de herencia, especialmente criollos relacionados con el francés y portugués en el Caribe meridional."
+      ],
+      "en": [
+        "Senior Lecturer in Linguistics at The UWI, St. Augustine, member of SIL Global (Americas), past president of the Society for Caribbean Linguistics (SCL) and member of the CIPL Executive Committee. Her research focuses on (socio)phonetics and heritage linguistics, especially French-related Creoles and Portuguese in the Southern Caribbean."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "pt": "UWIScholar",
+          "es": "UWIScholar",
+          "en": "UWIScholar"
+        },
+        "url": "https://uwischolar.sta.uwi.edu/scholar/9aa692db-b7da-384b-bb93-acb2666752bc"
+      },
+      {
+        "label": {
+          "pt": "Ciência Vitae",
+          "es": "Ciência Vitae",
+          "en": "Ciência Vitae"
+        },
+        "url": "https://www.cienciavitae.pt/en/471F-9FBB-2FF0"
+      },
+      {
+        "label": {
+          "pt": "Google Scholar",
+          "es": "Google Scholar",
+          "en": "Google Scholar"
+        },
+        "url": "https://scholar.google.com/citations?user=JyKubTYAAAAJ&hl=en"
+      },
+      {
+        "label": {
+          "pt": "ResearchGate",
+          "es": "ResearchGate",
+          "en": "ResearchGate"
+        },
+        "url": "https://www.researchgate.net/profile/Jo_Anne_Ferreira"
+      },
+      {
+        "label": {
+          "pt": "Academia.edu",
+          "es": "Academia.edu",
+          "en": "Academia.edu"
+        },
+        "url": "https://westindiesstaugustine.academia.edu/JoAnneSFerreira"
+      }
+    ]
   },
   "alicia": {
     "institution": "https://letras.filo.uba.ar/docentes/alicia-eugenia-carrizo",
