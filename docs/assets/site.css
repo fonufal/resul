@@ -38,3 +38,8 @@ body{min-height:100svh} main{flex:1 0 auto} .static-view{display:block} #home{di
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
 .profile-sources{overflow-wrap:anywhere}.ipa{font-family:'Noto Sans','DejaVu Sans',sans-serif}
+
+/* Internal-page breathing room; home viewport composition unchanged. */
+main > .static-view > .page{margin-top:clamp(24px,3vw,44px)}
+.dir-controls label{min-width:0;max-width:100%}
+.dir-controls select{min-width:0;max-width:100%}
