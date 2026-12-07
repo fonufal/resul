@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Programa editorial — duas coleções e manual
+- Página Publicações e índices de busca PT/ES/EN atualizados por decisão da coordenação. Distinção entre a coleção de cinco volumes prevista na proposta do RESUL, Linguística em Perspectiva Sul-Americana (cinco volumes, Miguel Oliveira Jr. e Carlos Alberto Faraco, ABRALIN) e o manual historiográfico de Cristina Altman e Guillermo Toscano y García. Obras previstas ou em desenvolvimento, sem atribuir financiamento específico ou anunciar publicação concluída.
+
 ## 07.12.2026 · Alicia Eugenia Carrizo
 - Inclusão solicitada pela coordenação no diretório unificado PT/ES/EN, em ordem alfabética, com perfil, busca e filtro de colaboração externa. Filiação e biografia verificadas nas páginas oficiais UBA/SAEL; sem retrato ou ORCID não confirmados. A inclusão pública não modifica a equipe formal originalmente submetida ao CNPq.
 
