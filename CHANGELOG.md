@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Revisão editorial da identidade gráfica
+- Revisão histórica, argumentativa e linguística aprovada para publicação; referências agrupadas por tema, descrição da matriz com quatro recortes, afinidades formais apresentadas como comparações, acesso aberto e links para obras/acervos. Catálogo dedicado `manutencao/identidade.json`, gerador e três páginas atualizados conjuntamente; SVG, paleta, estilos, rotas e navegação preservados. Nenhuma obra de terceiros reproduzida. Validação estática de paridade; execução integral do gerador e testes de navegador pendentes.
+
 ## 07.12.2026 · Perfil de Alexia Guerra Rivera
 - Biografia e contribuição autodeclaradas, ORCID e LinkedIn fornecidos pela pesquisadora, retrato autorizado Fenda 800 × 1000, sem reconstrução facial; PT/ES/EN, galeria e busca atualizadas. A coordenação nacional autodeclarada não altera a matriz científica formal.
 
