@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Fenda responsiva aprovada — retrato e paisagem
+- Recompostas as três formas com escala uniforme em duas matrizes móveis; preservados os contornos, paleta, tipografia Archivo, navegação e matriz desktop. Aplicação nas três línguas, com regras de entrada específicas para celulares horizontais. Aprovação expressa da coordenação, issue #3. Homologação física Safari/iPhone permanece pendente.
+
 ## 07.12.2026 · Paleta oficial nos retratos e vínculo da UFAL
 - Retrato aprovado preservado como fonte; composição vetorial autocontida usa exatamente #F4F1E8, #205C56 e #E9B83D nos campos gráficos e conserva o retrato monocromático. Atualizadas galeria e página individual em PT/ES/EN. UFAL vinculada ao portal institucional na filiação e na biografia. Padrão documentado.
 

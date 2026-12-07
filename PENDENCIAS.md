@@ -9,3 +9,5 @@
 | Atlas, dataset, indicadores e produtos | Responsáveis pelos eixos | Dados e materiais cientificamente validados; depósitos e identificadores verificáveis |
 | OAI-PMH, Dublin Core estendido e preservação | Coordenação E4 | Definir repositório apropriado, fluxo editorial e política de preservação; Pages sozinho não oferece essas funções |
 | Safari/iPhone real | Manutenção e coordenação | Executar em aparelho/navegador real; emulação não substitui esse teste |
+
+| Fenda responsiva — issue #3 | Manutenção e coordenação | Composição aprovada em prévia; conferir visualmente versão publicada no Safari/iPhone físico em retrato e paisagem, PT/ES/EN e ambas as perspectivas; registrar resultado |

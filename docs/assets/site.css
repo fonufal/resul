@@ -58,3 +58,65 @@ main > .static-view > .page{margin-top:clamp(8px,1vw,12px)}
 .profile-name-link:hover,.profile-name-link:focus-visible{text-decoration:underline;text-underline-offset:.12em}
 .profile-grid .bio a{color:inherit;text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:1px}
 .profile-grid .bio .profile-orcid{font:600 .65em/1.4 var(--font)}
+
+/* 07.12.2026 — Fenda 06: mobile compositions approved by the coordinator (issue #3).
+   Original contours, uniform group scales; desktop geometry and internal pages unchanged. */
+#home .matrix.landscape{display:none}
+@media (max-width:800px) and (orientation:portrait), (orientation:landscape) and (max-height:600px) and (max-width:1000px), (orientation:landscape) and (max-height:600px) and (pointer:coarse){
+ body:has(#home) .mast{padding:24px 5vw 0;gap:12px;align-items:flex-start}
+ body:has(#home) .wordmark{font-size:36px}
+ body:has(#home) .identity p{max-width:185px;font-size:12px;line-height:1.45;margin:16px 0 0}
+ body:has(#home) .edition{font-size:12px;letter-spacing:.065em}
+ body:has(#home) .edition .languages a{min-height:30px;text-underline-offset:4px}
+ body:has(#home) .mast .edition>a{min-height:40px;text-underline-offset:4px}
+ #home{align-items:center;justify-content:center;padding:22px 4vw 24px}
+ #home .fenda-stage{width:min(100%,430px);padding:0;margin:0 auto}
+ #home .perspectives{margin:0 0 10px;gap:18px}
+ #home .perspectives label{font-size:12px;min-height:44px;padding:0}
+ #home .field03{height:auto;aspect-ratio:360/370;container-type:inline-size;margin:0;isolation:isolate}
+ #home .matrix{inset:0;width:100%;height:100%;pointer-events:none}
+ #home .matrix.desktop{display:none}
+ #home .matrix.mobile{display:block}
+ #home .navword{font-size:clamp(23px,8.1cqw,35px);min-height:44px;padding:5px 8px 7px;align-items:center;white-space:nowrap;max-width:100%}
+ #home .access-projeto{--x:5%;--y:16%;--r:-5deg}
+ #home .access-pesquisadores{--x:98%;--y:42%;--r:4deg;--shift:-100%}
+ #home .access-noticias{--x:13%;--y:70%;--r:-6deg}
+ #home .access-publicacoes{--x:4%;--y:12%;--r:-5deg}
+ #home .access-dados{--x:97%;--y:35%;--r:4deg;--shift:-100%}
+ #home .access-formacao{--x:5%;--y:59%;--r:-6deg}
+ #home .access-divulgacao{--x:96%;--y:79%;--r:3deg;--shift:-100%}
+ #home #fontes:checked~.field03 .matrix .s1{transform:translate(13px,-8px) rotate(-5deg)}
+ #home #fontes:checked~.field03 .matrix .s2{transform:translate(-10px,6px) rotate(6deg)}
+ #home #fontes:checked~.field03 .matrix .s3{transform:translate(4px,4px) rotate(-3deg)}
+ body:has(#home) .footer{padding:16px 5vw;align-items:center}
+}
+@media (orientation:landscape) and (max-height:600px) and (max-width:1000px), (orientation:landscape) and (max-height:600px) and (pointer:coarse){
+ body:has(#home) .mast{padding:12px 5vw 0;align-items:center}
+ body:has(#home) .identity{display:flex;align-items:center;gap:20px}
+ body:has(#home) .identity p{max-width:280px;margin:0;font-size:11px}
+ body:has(#home) .wordmark{font-size:32px}
+ body:has(#home) .edition{display:flex;align-items:center;gap:16px}
+ body:has(#home) .edition .languages a,body:has(#home) .mast .edition>a{min-height:30px;display:flex;align-items:center}
+ #home{padding:0 4vw 12px;justify-content:flex-start}
+ #home .fenda-stage{width:min(100%,740px)}
+ #home .perspectives{margin:0 0 4px;gap:20px}
+ #home .perspectives label{min-height:35px}
+ #home .field03{aspect-ratio:720/315}
+ #home .matrix.mobile{display:none}
+ #home .matrix.landscape{display:block}
+ #home .navword{font-size:clamp(24px,5.9cqw,44px)}
+ #home .access-projeto{--x:10%;--y:18%;--r:-5deg}
+ #home .access-pesquisadores{--x:83%;--y:37%;--r:4deg;--shift:-100%}
+ #home .access-noticias{--x:58%;--y:74%;--r:-6deg}
+ #home .access-publicacoes{--x:5%;--y:12%;--r:-5deg}
+ #home .access-dados{--x:90%;--y:23%;--r:4deg;--shift:-100%}
+ #home .access-formacao{--x:25%;--y:52%;--r:-6deg}
+ #home .access-divulgacao{--x:94%;--y:77%;--r:3deg;--shift:-100%}
+ body:has(#home) .footer{padding:6px 5vw}
+}
+@media (max-width:350px) and (orientation:portrait){
+ #home .navword{font-size:clamp(20px,8cqw,28px)}
+ body:has(#home) .identity p{max-width:150px}
+ body:has(#home) .wordmark{font-size:32px}
+ body:has(#home) .edition .languages{gap:6px}
+}

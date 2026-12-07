@@ -22,3 +22,7 @@ Rode `manutencao/testar.cjs` sobre `https://fonufal.github.io/resul/`, confira a
 - Acesso anônimo por HTTPS: 83 páginas/recursos com HTTP 200 e SHA-256 idêntico aos arquivos revisados. Não se conta `.nojekyll` como recurso navegável.
 - Safari real no macOS: abertura da raiz e redirecionamento a PT, navegação no diretório e abertura direta de perfil com nome, conteúdo, afiliação e rodapé. Não realizado em Safari/iPhone físico. A cobertura de tamanhos móveis pré-publicação é emulação Chromium.
 - Chrome real no macOS: redirecionamento para PT, troca A Rede → Recursos (quatro acessos) e retorno, busca por Toscano, abertura direta do perfil, afiliação e vínculo ORCID. Os testes da versão pública foram complementados pela comparação de bytes e pela matriz local de dimensões, não por um teste em iPhone físico.
+
+## 07/12/2026 — Revisão responsiva aprovada (issue #3)
+- A coordenação aprovou a prévia com as geometrias uniformes 360×370 (retrato) e 720×315 (paisagem). Protótipo isolado em Chromium, com fonte substituta: 48 combinações (8 dimensões × 3 idiomas × 2 perspectivas) sem sobreposição de links ou rolagem horizontal. Não equivale a teste da versão integrada com Archivo nem a Safari físico.
+- Integração conserva a matriz desktop e os links/controles existentes, replica as duas novas matrizes na fonte geradora e nas três entradas linguísticas; CSS restrito à entrada. A suíte completa e a validação física continuam pendentes neste ambiente.
