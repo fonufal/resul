@@ -148,7 +148,46 @@
   },
   "alexia": {
     "institution": "https://humanidades.uach.cl/academicos-instituto-de-linguistica-y-literatura-2/",
-    "orcid": null
+    "orcid": "0009-0001-9836-6283",
+    "institution_url": "https://www.uach.cl",
+    "bio": {
+      "pt": [
+        "Docente e pesquisadora do Instituto de Linguística e Literatura da UACh, coordena Linguística Inglesa. Ex-diretora e ex-presidente da SOCHIL, cofundadora da REDSALAS e representante do Chile no CIPL. Pesquisa aquisição de L2, bilinguismo e ensino e aprendizagem de inglês como língua estrangeira."
+      ],
+      "es": [
+        "Docente e investigadora del Instituto de Lingüística y Literatura de la UACh, coordina Lingüística Inglesa. Exdirectora y expresidenta de SOCHIL, cofundadora de REDSALAS y representante de Chile ante el CIPL. Investiga adquisición de L2, bilingüismo y enseñanza y aprendizaje del inglés como lengua extranjera."
+      ],
+      "en": [
+        "Teacher and researcher at the Institute of Linguistics and Literature, UACh; English Linguistics Coordinator. Former Director and President of SOCHIL, co-founder of REDSALAS and Chilean representative to CIPL. Researches L2 acquisition, bilingualism and EFL learning and teaching."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "pt": "UACh",
+          "es": "UACh",
+          "en": "UACh"
+        },
+        "url": "https://www.uach.cl"
+      }
+    ],
+    "inline_links": true,
+    "personal_url": "https://www.linkedin.com/in/alexia-guerra-rivera-1b809697/",
+    "personal_label": {
+      "pt": "LinkedIn",
+      "es": "LinkedIn",
+      "en": "LinkedIn"
+    },
+    "photo": "portraits/alexia-fenda.webp",
+    "photo_alt": {
+      "pt": "Retrato em preto e branco de Alexia Guerra Rivera.",
+      "es": "Retrato en blanco y negro de Alexia Guerra Rivera.",
+      "en": "Black-and-white portrait of Alexia Guerra Rivera."
+    },
+    "photo_credit": "Fotografia fornecida por Alexia Guerra Rivera em 07.12.2026, com autorização expressa de edição e publicação. Recorte do fundo, escala de cinza, contraste e composição na paleta Fenda sem geração ou reconstrução facial; WebP 800 × 1000 sem perdas.",
+    "photo_treatment": "fenda-approved",
+    "photo_width": 800,
+    "photo_height": 1000
   },
   "daniel": {
     "institution": "https://postgrado.udec.cl/catalogo/academico/daniel-ignacio-pereira-pereira",

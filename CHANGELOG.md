@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Perfil de Alexia Guerra Rivera
+- Biografia e contribuição autodeclaradas, ORCID e LinkedIn fornecidos pela pesquisadora, retrato autorizado Fenda 800 × 1000, sem reconstrução facial; PT/ES/EN, galeria e busca atualizadas. A coordenação nacional autodeclarada não altera a matriz científica formal.
+
 ## 07.12.2026 · Perfil de Francisco Eduardo Vieira e revisão textual
 - Biografia, filiação, ORCID e HGEL conforme informações do pesquisador; retrato autorizado tratado sem reconstrução facial, WebP 800 × 1000. Fonte, galeria, perfil e busca em PT/ES/EN.
 - Ajuste de capitalização do Atlas e paralelismo das descrições de Dados e Atlas e Formação, mantendo o caráter previsto das entregas.

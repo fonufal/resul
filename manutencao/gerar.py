@@ -13,7 +13,7 @@ labels={
 slugs={'home':'','projeto':'projeto','pesquisadores':'pesquisadores','noticias':'noticias','publicacoes':'publicacoes','dados':'dados','formacao':'formacao','divulgacao':'divulgacao','identidade':'projeto/identidade','indice':'indice','news':'noticias/aprovacao-prosul'}
 sections=['projeto','pesquisadores','noticias','publicacoes','dados','formacao','divulgacao']
 people=[
-('alexia','Alexia Guerra Rivera','UACh','Chile','AG',tri('Coordenação binacional de E1, curadoria das fontes chilenas, diversidade linguística e articulação científica no Chile.','Coordinación binacional de E1, curaduría de fuentes chilenas, diversidad lingüística y articulación científica en Chile.','Binational coordination of E1, curation of Chilean sources, linguistic diversity and scientific coordination in Chile.')),
+('alexia','Alexia Guerra Rivera','UACh','Chile','AG',tri('Copesquisadora e coordenadora nacional. Cartografia curricular, análise do caso chileno, diversidade linguística e multilinguismo.','Coinvestigadora y coordinadora nacional. Cartografía curricular, análisis del caso chileno, diversidad lingüística y multilingüismo.','Co-investigator and national coordinator. Contributes to curricular mapping, Chilean case analysis, linguistic diversity and multilingualism.')),
 ('amparo','Amparo Fernández','UDELAR/FHCE','Uruguai','AF',tri('Coordenação da participação uruguaia, cartografia curricular e bibliográfica, historiografia, discurso, contato de línguas e racialização.','Coordinación de la participación uruguaya, cartografía curricular y bibliográfica, historiografía, discurso, contacto de lenguas y racialización.','Coordination of Uruguayan participation, curricular and bibliographic mapping, historiography, discourse, language contact and racialisation.')),
 ('faraco','Carlos Alberto Faraco','UFPR','Brasil','CF',tri('Coordenação editorial da coleção, definição de diretrizes autorais, revisão cruzada entre países e materiais didáticos derivados.','Coordinación editorial de la colección, directrices para autores, revisión cruzada entre países y materiales didácticos derivados.','Editorial coordination of the collection, author guidelines, cross-country review and related teaching materials.')),
 ('cleber','Cléber Alves de Ataíde','UFPE','Brasil','CA',tri('Liderança institucional do E2, coordenação científica no Brasil, integração entre coleta, análise, formação e produção editorial.','Liderazgo institucional de E2, coordinación científica en Brasil e integración entre recopilación, análisis, formación y producción editorial.','Institutional leadership of E2, scientific coordination in Brazil and integration of data collection, analysis, training and editorial production.')),
@@ -49,7 +49,7 @@ def profile_links(id,lang):
  if p.get('inline_links'):
   links=[]
   if p.get('personal_url'):
-   links.append(f'<a href="{E(p["personal_url"])}">{E(t(lang,"Página pessoal","Página personal","Personal website"))}</a>')
+   links.append(f'<a href="{E(p["personal_url"])}">{E(p.get("personal_label",{}).get(lang,t(lang,"Página pessoal","Página personal","Personal website")))}</a>')
   if p.get('orcid'):
    links.append(f'<a href="https://orcid.org/{E(p["orcid"])}">ORCID</a>')
   return '<p class="profile-sources">'+' · '.join(links)+'</p>' if links else ''
