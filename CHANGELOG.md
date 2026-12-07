@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Links integrados aos perfis
+- Links de atuação inseridos nas menções do texto biográfico; página pessoal vinculada ao nome e ORCID à filiação. Eliminada a linha redundante de links no perfil de Miguel nas três línguas; regra registrada no catálogo e no gerador.
+
 ## 07.12.2026 · Sistema fotográfico Fenda e concisão dos perfis
 - Retrato de Miguel integrado à gramática da Fenda: fotografia existente recortada por máscara, composição em papel, verde e amarelo, sem reconstrução facial. Mesmo padrão para novos retratos.
 - Limites por idioma: 350 caracteres de biografia e 160 de participação, validados pelo gerador. Perfil de Miguel sintetizado e cinco links de atuação incorporados; ORCID preservado. Síntese do perfil de Eliete para atender ao limite de participação.

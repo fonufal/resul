@@ -56,3 +56,9 @@ main > .static-view > .page{margin-top:clamp(8px,1vw,12px)}
 .portrait--fenda .portrait-accent{position:absolute;inset:0;z-index:3;background:#E9B83D;clip-path:polygon(32.5% 92%,58% 87%,75% 86%,100% 81.5%,100% 96.5%,32.5% 96.5%);pointer-events:none}
 .profile-grid .bio .profile-sources{font:600 15px/1.6 var(--font);margin-top:1.25em}
 .profile-grid .bio .profile-sources a{display:inline-block;text-underline-offset:.16em}
+
+/* Inline profile links preserve the editorial hierarchy. */
+.profile-name-link{color:inherit;text-decoration:none}
+.profile-name-link:hover,.profile-name-link:focus-visible{text-decoration:underline;text-underline-offset:.12em}
+.profile-grid .bio a{color:inherit;text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:1px}
+.profile-grid .bio .profile-orcid{font:600 .65em/1.4 var(--font)}
