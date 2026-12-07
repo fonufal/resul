@@ -43,6 +43,7 @@ p.on('pageerror',e=>{err.push('JS '+e);console.error(e)});
 for(const lang of loc){
  await p.goto(base+lang+'/pesquisadores/');await p.evaluate(()=>document.fonts.ready);
  assert(await p.locator('article h1').isVisible(),'directory '+lang);
+ assert((await p.locator('article h1').textContent())===({pt:'Equipe',es:'Equipo',en:'Team'}[lang]),'team heading '+lang);
  const sources=await p.locator('.person').count();assert(sources===16,'directory count '+lang);
  await p.locator('#people-search').fill('toscano');assert(await p.locator('.person:visible').count()===1,'search '+lang);
  await p.locator('.person:visible').click();assert(await p.locator('.profile-sources a').count()===2,'profile links '+lang);

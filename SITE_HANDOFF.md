@@ -21,3 +21,5 @@ Dados, Atlas, repositório, DOI, OAI-PMH, indicadores e produtos editoriais não
 - Nos perfis com `inline_links`, inserir os links institucionais nas respectivas menções biográficas. O nome permanece sem hiperlink; `personal_url` e ORCID aparecem juntos em uma única linha ao final do perfil, quando disponíveis. Não repetir os links institucionais nessa linha. Os limites de caracteres consideram apenas o texto visível.
 
 - Vincular a sigla da instituição ao portal oficial na filiação (campo `institution_url`) e nas menções biográficas pertinentes, preservando o nome sem hiperlink.
+
+- Denominação pública do diretório: Equipe / Equipo / Team. Manter o slug histórico `pesquisadores/` em todas as línguas e os endereços individuais; não confundir diretório público com equipe formal submetida ao CNPq.

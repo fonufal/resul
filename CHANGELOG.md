@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Equipe / Equipo / Team
+- Denominação do diretório unificado alterada por decisão da coordenação em PT/ES/EN. Atualizados acessos Fenda, títulos, retornos dos perfis, referências internas, índices, identidade gráfica, fonte geradora e teste de título. Rotas históricas `pesquisadores/`, filtros e 16 perfis preservados; não altera composição formal da equipe.
+
 ## 07.12.2026 · Programa editorial — duas coleções e manual
 - Página Publicações e índices de busca PT/ES/EN atualizados por decisão da coordenação. Distinção entre a coleção de cinco volumes prevista na proposta do RESUL, Linguística em Perspectiva Sul-Americana (cinco volumes, Miguel Oliveira Jr. e Carlos Alberto Faraco, ABRALIN) e o manual historiográfico de Cristina Altman e Guillermo Toscano y García. Obras previstas ou em desenvolvimento, sem atribuir financiamento específico ou anunciar publicação concluída.
 
