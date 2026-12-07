@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Perfil de Jo-Anne S. Ferreira
+- Biografias trilíngues fornecidas pela pesquisadora, sintetizadas dentro do limite editorial; afiliação, cinco links acadêmicos e ORCID incorporados ao perfil e biografias aos índices. Função de pesquisadora explicitada, sem alterar a liderança de E3 prevista na proposta. Fotografia recebida (313 × 229 px), não publicada: recorte fechado incompatível com o tratamento Fenda sem perda facial; aguarda solução visual ou imagem alternativa. Validação estática pontual; suíte integral pendente.
+
 ## 07.12.2026 · Equipe / Equipo / Team
 - Denominação do diretório unificado alterada por decisão da coordenação em PT/ES/EN. Atualizados acessos Fenda, títulos, retornos dos perfis, referências internas, índices, identidade gráfica, fonte geradora e teste de título. Rotas históricas `pesquisadores/`, filtros e 16 perfis preservados; não altera composição formal da equipe.
 
