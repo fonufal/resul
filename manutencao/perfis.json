@@ -79,7 +79,48 @@
   },
   "francisco": {
     "institution": "https://sigaa.ufpb.br/sigaa/public/docente/portal.jsf?siape=2349477",
-    "orcid": "0000-0001-5076-4488"
+    "orcid": "0000-0001-5076-4488",
+    "institution_url": "https://www.ufpb.br/",
+    "bio": {
+      "pt": [
+        "Docente da UFPB e líder do HGEL – Historiografia, Gramática e Ensino de Línguas. Coordena o Programa de Pós-Graduação em Linguística e Ensino (PGLE) e leciona no Programa de Pós-Graduação em Linguística (PROLING). Bolsista de produtividade em pesquisa do CNPq. Atua em historiografia da linguística e linguística aplicada."
+      ],
+      "es": [
+        "Docente de la UFPB y líder del HGEL – Historiografia, Gramática e Ensino de Línguas. Coordina el Programa de Posgrado en Lingüística y Enseñanza (PGLE) y enseña en el Programa de Posgrado en Lingüística (PROLING). Becario de productividad investigadora del CNPq. Investiga historiografía de la lingüística y lingüística aplicada."
+      ],
+      "en": [
+        "Faculty member at UFPB and leader of HGEL – Historiografia, Gramática e Ensino de Línguas. Coordinates the Graduate Programme in Linguistics and Teaching (PGLE) and teaches in the Graduate Programme in Linguistics (PROLING). CNPq research productivity fellow. Researches linguistic historiography and applied linguistics."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "pt": "UFPB",
+          "es": "UFPB",
+          "en": "UFPB"
+        },
+        "url": "https://www.ufpb.br/"
+      },
+      {
+        "label": {
+          "pt": "HGEL",
+          "es": "HGEL",
+          "en": "HGEL"
+        },
+        "url": "https://hgel.com.br/"
+      }
+    ],
+    "inline_links": true,
+    "photo": "portraits/francisco-fenda.webp",
+    "photo_alt": {
+      "pt": "Retrato em preto e branco de Francisco Eduardo Vieira.",
+      "es": "Retrato en blanco y negro de Francisco Eduardo Vieira.",
+      "en": "Black-and-white portrait of Francisco Eduardo Vieira."
+    },
+    "photo_credit": "Fotografia fornecida por Francisco Eduardo Vieira em 07.12.2026 para publicação no RESUL. Recorte do fundo, escala de cinza, ajuste de contraste e composição na paleta Fenda, sem geração ou reconstrução facial. WebP 800 × 1000 sem perdas.",
+    "photo_treatment": "fenda-approved",
+    "photo_width": 800,
+    "photo_height": 1000
   },
   "cristina": {
     "institution": "https://linguistica.fflch.usp.br/pos/orientadores/altman",

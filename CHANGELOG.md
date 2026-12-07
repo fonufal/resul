@@ -1,5 +1,9 @@
 # Histórico
 
+## 07.12.2026 · Perfil de Francisco Eduardo Vieira e revisão textual
+- Biografia, filiação, ORCID e HGEL conforme informações do pesquisador; retrato autorizado tratado sem reconstrução facial, WebP 800 × 1000. Fonte, galeria, perfil e busca em PT/ES/EN.
+- Ajuste de capitalização do Atlas e paralelismo das descrições de Dados e Atlas e Formação, mantendo o caráter previsto das entregas.
+
 ## 07.12.2026 · Quebra de linha em nomes próprios
 - Desativadas a hifenização automática (inclusive WebKit) e a quebra arbitrária de palavras nos nomes da galeria, nos títulos de perfis e nos links de pesquisadores dos índices. Mantidos os tamanhos, a composição e as quebras naturais entre palavras. Acrescentada verificação de propriedades e geometria dos nomes à suíte Playwright. Suíte integral e Safari físico pendentes.
 
