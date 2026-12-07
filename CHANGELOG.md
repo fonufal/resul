@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Paleta oficial nos retratos e vínculo da UFAL
+- Retrato aprovado preservado como fonte; composição vetorial autocontida usa exatamente #F4F1E8, #205C56 e #E9B83D nos campos gráficos e conserva o retrato monocromático. Atualizadas galeria e página individual em PT/ES/EN. UFAL vinculada ao portal institucional na filiação e na biografia. Padrão documentado.
+
 ## 07.12.2026 · Página pessoal e ORCID nos perfis
 - Nome sem hiperlink; página pessoal e ORCID reunidos em uma linha discreta ao final do perfil de Miguel, nas três línguas. Links institucionais mantidos no texto biográfico. Gerador e documentação atualizados.
 

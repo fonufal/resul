@@ -48,7 +48,7 @@ main > .static-view > .page{margin-top:clamp(8px,1vw,12px)}
 .profile-grid .bio h2+p+p{margin-top:.75em}
 
 /* Approved Fenda portrait: complete editorial asset, with no secondary clipping or recolouring. */
-.portrait--approved{aspect-ratio:4/5;clip-path:none;background:#ECE3D4}
+.portrait--approved{aspect-ratio:4/5;clip-path:none;background:#F4F1E8}
 .portrait--approved img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;filter:none}
 .profile-grid .bio .profile-sources{font:600 15px/1.6 var(--font);margin-top:1.25em}
 .profile-grid .bio .profile-sources a{display:inline-block;text-underline-offset:.16em}
