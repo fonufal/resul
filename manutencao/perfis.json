@@ -1,7 +1,28 @@
 {
   "miguel": {
     "institution": "https://fale.ufal.br/pesquisa/grupos/fonufal",
-    "orcid": "0000-0002-0866-0535"
+    "orcid": "0000-0002-0866-0535",
+    "photo": "portraits/miguel.webp",
+    "photo_alt": {
+      "pt": "Retrato em preto e branco de Miguel Oliveira Jr.",
+      "es": "Retrato en blanco y negro de Miguel Oliveira Jr.",
+      "en": "Black-and-white portrait of Miguel Oliveira Jr."
+    },
+    "photo_credit": "Fotografia fornecida e autorizada pelo pesquisador para publicação no RESUL, 07.12.2026.",
+    "bio": {
+      "pt": [
+        "Professor associado de Linguística da Universidade Federal de Alagoas (UFAL) e doutor em Linguística pela Simon Fraser University, no Canadá. Lidera o grupo de pesquisa fonUFAL e coordena o LAPELC². Foi pesquisador visitante na University College London (UCL) entre 2023 e 2024.",
+        "É editor-chefe de Cadernos de Linguística e ex-presidente da Associação Brasileira de Linguística (ABRALIN)."
+      ],
+      "es": [
+        "Profesor asociado de Lingüística de la Universidade Federal de Alagoas (UFAL) y doctor en Lingüística por la Simon Fraser University, Canadá. Dirige el grupo de investigación fonUFAL y coordina el LAPELC². Fue investigador visitante en University College London (UCL) entre 2023 y 2024.",
+        "Es editor jefe de Cadernos de Linguística y expresidente de la Associação Brasileira de Linguística (ABRALIN)."
+      ],
+      "en": [
+        "Associate Professor of Linguistics at the Federal University of Alagoas (UFAL) and holder of a PhD in Linguistics from Simon Fraser University, Canada. He leads the fonUFAL research group and coordinates LAPELC². He was a visiting scholar at University College London (UCL) from 2023 to 2024.",
+        "He is editor-in-chief of Cadernos de Linguística and a former president of the Brazilian Linguistics Association (ABRALIN)."
+      ]
+    }
   },
   "cleber": {
     "institution": "https://www.ufpe.br/dep-letras/corpo-docente",
