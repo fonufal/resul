@@ -1,229 +1,319 @@
 {
   "pt": {
     "meta": "Concepção e pesquisa visual",
-    "lead": "O lugar de onde se olha",
+    "lead": "Fenda",
     "intro": [
-      "Em <i>América invertida</i>, cuja versão mais conhecida data de 1943, Joaquín Torres García coloca o sul no alto do mapa. A mudança de orientação altera a leitura de uma figura familiar. A proposta da Escola do Sul, exposta em <a href=\"https://icaa.mfah.org/s/es/item/1245960\" rel=\"noopener noreferrer\"><i>La Escuela del Sur</i></a>, interessa tanto pelo gesto gráfico quanto pela discussão sobre o lugar da América do Sul na vida intelectual.",
-      "O RESUL investiga que lugar ocupam as teorias e os conceitos desenvolvidos na América Latina e no Caribe na formação universitária da própria região. No portal, a mudança de orientação é explorada pela reorganização de uma mesma matriz em dois percursos de navegação.",
-      "As referências apresentadas a seguir permitem examinar procedimentos específicos de Fenda: o recorte, a relação entre tinta e papel, a organização espacial da escrita e a variação de uma composição. Outras dizem respeito à edição e à circulação do conhecimento, dimensões do projeto que ultrapassam o desenho do portal. As aproximações formais aqui descritas não constituem, por si sós, provas de influência direta."
+      "A identidade gráfica do RESUL parte de uma pesquisa sobre a produção visual latino-americana e caribenha, particularmente a experimentação gráfica de revistas, oficinas tipográficas e cartazes do século XX."
     ],
     "sections": [
       [
         "Fenda",
         [
-          "A identidade gráfica do RESUL recebeu o nome de Fenda. Na matriz reproduzida abaixo, três figuras irregulares são separadas por intervalos. Quatro recortes internos deixam à mostra o fundo.",
-          "A disposição das palavras acompanha os contornos das figuras. Alguns títulos ocupam os intervalos entre elas; outros ultrapassam seus limites. Desenvolvida para o RESUL, a matriz admite diferentes arranjos, explorados inicialmente na navegação do portal. O desenho poderá ser adaptado às dimensões de livros, cartazes e outros materiais."
+          "Três figuras irregulares compõem a matriz. Os espaços entre elas formam uma passagem que atravessa o desenho; quatro recortes internos expõem a cor do fundo. As palavras se distribuem entre as figuras, acompanham seus contornos e, em alguns pontos, ultrapassam seus limites.",
+          "Fenda foi concebida como uma identidade variável. A disposição das figuras, a escala dos títulos e as combinações de cores podem ser modificadas de acordo com o conteúdo e o suporte. Sua primeira aplicação é o portal do RESUL."
         ],
         "matrix",
-        "Matriz gráfica de Fenda."
+        "Matriz gráfica de Fenda.",
+        ""
       ],
       [
-        "A linguagem gráfica das publicações",
+        "Orientação",
         [
-          "Nas capas de <a href=\"https://www.museoreinasofia.es/exposicion/redes-vanguardia-amauta-america-latina-1926-1930/\" rel=\"noopener noreferrer\"><i>Amauta</i></a>, revista fundada por José Carlos Mariátegui em Lima em 1926, o desenho e a tipografia dividem o papel em áreas de contraste. José Sabogal desenhou várias capas, entre elas a do número 26, de 1929. A comparação com Fenda diz respeito à economia de elementos: contornos marcados, áreas de tinta e fundo aparente. A substituição das imagens de um número para outro também permite observar como uma publicação conserva sua identidade sem repetir a capa.",
-          "As capas de <a href=\"https://ahira.com.ar/revistas/crisis/\" rel=\"noopener noreferrer\"><i>Crisis</i></a>, revista argentina cuja primeira fase se estendeu de 1973 a 1976, reservam amplo espaço à tipografia. Os títulos dos artigos participam da composição, e a cor varia entre os números. No RESUL, os títulos de navegação também integram o desenho: a mudança de percurso redistribui as palavras, enquanto a cor distingue as seções. Em ambos os casos, é a organização gráfica que dá unidade a conteúdos variáveis.",
-          "A revista caribenha <a href=\"https://chimurengachronic.co.za/savacou/\" rel=\"noopener noreferrer\"><i>Savacou</i></a>, fundada em 1970, permite examinar a relação entre o nome de uma publicação e seu grafismo. O desenho de suas capas, associado ao trabalho de Pat Bishop, integra letras e formas irregulares. A capa do número duplo 11/12 oferece um ponto de comparação com Fenda, em que o posicionamento das palavras depende dos contornos e dos intervalos do desenho. A revista também acolheu a produção de Aubrey Williams, cuja pintura integra o repertório visual do RESUL.",
-          "Em <i>Pregão turístico do Recife</i> (1955), de João Cabral de Melo Neto, publicado pela oficina <a href=\"https://www.proceedings.blucher.com.br/article-details/o-grfico-amador-um-estudo-comparativo-entre-os-tipos-da-oficina-e-a-composio-tipogrfica-de-alguns-livros-33806\" rel=\"noopener noreferrer\">O Gráfico Amador</a>, Aloísio Magalhães explorou o contraste entre linhas e massas de tinta e integrou a caligrafia à composição da página. Essa experiência da oficina recifense interessa ao projeto gráfico dos livros do RESUL: a distribuição do texto, das imagens e das margens será parte da concepção de cada coleção. No portal, a escrita já ocupa o mesmo espaço composicional das figuras."
-        ]
-      ],
-      [
-        "Escrita, imagem e cor",
-        [
-          "Em <i>GRRR</i> (1969) e na antologia <a href=\"https://www.bibliotecanacionaldigital.gob.cl/visor/BND%3A605077\" rel=\"noopener noreferrer\"><i>Poesía visiva en el mundo</i></a> (1972), <a href=\"https://guillermodeisler.cl/el-archivo/cronologia-biografica-del-artista-visual-guillermo-deisler/\" rel=\"noopener noreferrer\">Guillermo Deisler</a> investiga a escrita como matéria visual. A posição dos sinais e os intervalos entre eles interferem na leitura. Em Fenda, a escrita também participa da estrutura espacial: os títulos acompanham as figuras e ocupam as áreas entre elas. As <a href=\"https://www.memoriachilena.gob.cl/602/w3-article-94433.html\" rel=\"noopener noreferrer\">Ediciones Mimbre</a>, que publicaram esses trabalhos, distribuíam gratuitamente folhetos de poesia, outra dimensão de interesse para o programa de acesso aberto do RESUL.",
-          "A pintura <a href=\"https://britishartstudies.ac.uk/issues/08/aubrey-williams/\" rel=\"noopener noreferrer\"><i>Olmec Maya – Now and Coming Time</i></a> (1985), de Aubrey Williams, distribui marcas de diferentes dimensões por campos irregulares de cor. O pintor guianense incorporou referências à arqueologia mesoamericana nessa série. A comparação com Fenda é composicional: figuras de dimensões e contornos distintos ocupam uma superfície comum, e os intervalos ajudam a diferenciá-las. A matriz do portal traduz esse problema em três massas de cor plana, com recortes que deixam o fundo visível.",
-          "Nos tecidos de <a href=\"https://www.vam.ac.uk/articles/althea-mcnish-an-introduction\" rel=\"noopener noreferrer\">Althea McNish</a>, o motivo se repete ao longo da superfície. Em <i>Golden Harvest</i>, comercializado em 1959, hastes alongadas e contrastes de cor dão ritmo ao padrão. Os campos de trigo de Essex haviam recordado à artista as plantações de cana-de-açúcar de Trinidad. Fenda não reproduz um padrão têxtil: a afinidade reside na distinção entre o que permanece reconhecível e o que pode variar. Na matriz do RESUL, os contornos se mantêm reconhecíveis enquanto a disposição e as cores se alteram.",
-          "O cartaz <a href=\"https://museocoleccion.uprrp.edu/objects/3130/modesta\" rel=\"noopener noreferrer\"><i>Modesta</i></a> (1956), de Lorenzo Homar, anuncia um filme sobre os direitos das mulheres em uma comunidade rural porto-riquenha. Produzido no contexto da <a href=\"https://sova.si.edu/record/nmah.ac.0615\" rel=\"noopener noreferrer\">División de Educación de la Comunidad (DIVEDCO)</a>, reserva espaço para as informações de exibição e anuncia a entrada gratuita. A relação com o RESUL diz respeito à organização gráfica da comunicação pública: os materiais de divulgação deverão combinar imagens, títulos e informações de serviço de modo que o conteúdo e as condições de acesso sejam identificáveis. No portal, a hierarquia entre títulos e texto de leitura já distingue essas funções.",
-          "Em <a href=\"https://www.vam.ac.uk/articles/revolutionary-design-ospaaal-and-the-art-of-the-poster/\" rel=\"noopener noreferrer\"><i>Folding Nixon</i></a> (1972), Alfredo Rostgaard explora a dobra do papel para transformar um retrato de Nixon em uma figura vampiresca. O cartaz integra a produção da <a href=\"https://www.vam.ac.uk/articles/solidarity-and-design-an-introduction-to-ospaaal\" rel=\"noopener noreferrer\">Organização de Solidariedade dos Povos da África, Ásia e América Latina (OSPAAAL)</a>, fundada em Havana em 1966, no contexto da solidariedade política tricontinental. A ação de quem manipula o suporte modifica a imagem. No portal do RESUL, a escolha de um percurso também reorganiza a composição; a transformação é digital e serve à navegação."
-        ]
-      ],
-      [
-        "Documentação e memória",
-        [
-          "O <a href=\"https://designobjective.org/archive/\" rel=\"noopener noreferrer\">Design Objective Archive</a>, de Trinidad e Tobago, documenta a produção gráfica do país. Sua pertinência para a identidade do RESUL está no método de documentação: identificar obras, autores, suportes e datas, preservando a procedência das referências. A página de identidade deverá registrar também as versões da matriz e suas aplicações. O arquivo é uma referência documental, sem que lhe seja atribuída uma influência estilística específica."
-        ]
-      ],
-      [
-        "A navegação",
-        [
-          "O portal organiza seus conteúdos em dois conjuntos. <strong>A rede</strong> apresenta o projeto, sua equipe e as notícias. <strong>Recursos</strong> reúne as publicações, os dados e o Atlas, a formação e a divulgação científica.",
-          "Na passagem entre esses conjuntos, as figuras da matriz se reorganizam para acomodar os títulos. Quando o visitante seleciona uma seção, a cor correspondente se expande pela página. Em dispositivos móveis, a disposição das formas e das palavras é adaptada às dimensões da tela.",
-          "A alternância entre os dois percursos é a aplicação digital do problema de orientação e transformação apresentado nas referências visuais. A figura muda de posição em função da escolha do visitante."
-        ]
-      ],
-      [
-        "Cor",
-        [
-          "Na entrada do portal, duas figuras de cor quase preta e uma vermelha ocupam o fundo creme. Nas páginas internas, a paleta ganha outras cores.",
-          "O verde identifica a equipe; o rosa, as notícias; o azul, as publicações e os dados; o vermelho, a formação; e o amarelo, a divulgação científica. A página do projeto utiliza um fundo escuro. Os dois tons de vermelho destinam-se à composição inicial e às páginas de leitura.",
-          "O contraste inicial entre tinta escura, vermelho e fundo claro aproxima-se da economia cromática observada nas publicações impressas. A ampliação da paleta distingue conteúdos sem abandonar os contornos da matriz; essa variação aproxima-se do problema gráfico observado em <i>Crisis</i> e nos tecidos de McNish. Os valores cromáticos foram definidos para o portal."
+          "Em <i>América invertida</i>, desenho cuja versão mais conhecida data de 1943, Joaquín Torres García coloca o sul no alto do mapa. O gesto altera a leitura de uma imagem familiar e sintetiza a perspectiva apresentada pelo artista uruguaio em <a href=\"https://icaa.mfah.org/s/es/item/1245960\" rel=\"noopener noreferrer\"><i>La Escuela del Sur</i></a>.",
+          "A questão interessa ao RESUL, que investiga o lugar ocupado pelas teorias e pelos conceitos desenvolvidos na América Latina e no Caribe na formação universitária da própria região.",
+          "A mudança de orientação é também um princípio composicional de Fenda. No portal, uma mesma matriz assume duas configurações, correspondentes aos percursos de navegação <strong>A rede</strong> e <strong>Recursos</strong>.",
+          "O primeiro apresenta o projeto, sua equipe e as notícias. O segundo reúne as publicações, os dados e o Atlas, a formação e a divulgação científica."
         ],
-        "swatches"
+        null,
+        null,
+        "<figure class=\"graphic-diagram\"><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px\"><svg role=\"img\" aria-label=\"Matriz inicial\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg><svg role=\"img\" aria-label=\"Matriz reorganizada\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" style=\"transform-box:fill-box;transform-origin:center;transform:translate(75px,-20px) rotate(-10deg)\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" style=\"transform-box:fill-box;transform-origin:center;transform:translate(-65px,45px) rotate(11deg)\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" style=\"transform-box:fill-box;transform-origin:center;transform:translate(-10px,-70px) rotate(-12deg)\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg></div><figcaption>Estudo da matriz: posição inicial e transformação das três figuras na configuração desktop. <a href=\"../../index.html\">Experimentar a navegação.</a></figcaption></figure>"
+      ],
+      [
+        "Recorte e contraforma",
+        [
+          "O desenho das figuras explora o contraste entre áreas preenchidas e vazias. A irregularidade dos contornos permite aproximar e separar as formas, acomodar palavras e estabelecer diferentes proporções entre os elementos da composição.",
+          "Entre as referências gráficas estão as capas de <a href=\"https://www.museoreinasofia.es/exposicion/redes-vanguardia-amauta-america-latina-1926-1930/\" rel=\"noopener noreferrer\"><i>Amauta</i></a>, revista peruana fundada por José Carlos Mariátegui em 1926. Nos desenhos de José Sabogal, como o da capa do número 26, de 1929, contornos marcados e áreas de tinta contrastam com o fundo do papel.",
+          "A distribuição de massas irregulares de cor está presente também na pintura de Aubrey Williams. Em <a href=\"https://britishartstudies.ac.uk/issues/08/aubrey-williams/\" rel=\"noopener noreferrer\"><i>Olmec Maya – Now and Coming Time</i></a> (1985), o artista guianense distribui marcas e figuras de diferentes dimensões por uma superfície cromática descontínua.",
+          "Em Fenda, esse problema composicional é explorado por meio de três massas de cor plana. As incisões interrompem as áreas preenchidas e fazem do fundo um elemento ativo do desenho."
+        ],
+        null,
+        null,
+        "<figure class=\"graphic-diagram\"><svg role=\"img\" aria-label=\"Detalhe de recorte interno\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewBox=\"120 35 265 185\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg><figcaption>Detalhe ampliado de uma contraforma da matriz original.</figcaption></figure>"
+      ],
+      [
+        "Escrita e grafismo",
+        [
+          "Os títulos do portal integram a matriz gráfica. A posição das palavras responde aos contornos das figuras, aos intervalos entre elas e às proporções da composição.",
+          "A exploração visual da escrita encontra referências na obra de <a href=\"https://guillermodeisler.cl/el-archivo/cronologia-biografica-del-artista-visual-guillermo-deisler/\" rel=\"noopener noreferrer\">Guillermo Deisler</a>, particularmente em <i>GRRR</i> (1969) e na antologia <a href=\"https://www.bibliotecanacionaldigital.gob.cl/visor/BND%3A605077\" rel=\"noopener noreferrer\"><i>Poesía visiva en el mundo</i></a> (1972). A disposição dos sinais e dos espaços na página participa da construção do sentido.",
+          "A tipografia assume também uma função gráfica nas capas das revistas <a href=\"https://ahira.com.ar/revistas/crisis/\" rel=\"noopener noreferrer\"><i>Crisis</i></a>, da Argentina, e <a href=\"https://chimurengachronic.co.za/savacou/\" rel=\"noopener noreferrer\"><i>Savacou</i></a>, do Caribe. Em <i>Crisis</i>, os títulos dos artigos ocupam a própria composição da capa. Em <i>Savacou</i>, cujo projeto gráfico inclui o trabalho da artista trinitária Pat Bishop, letras e formas irregulares compartilham a superfície impressa, como na capa do número duplo 11/12. Aubrey Williams também participou da produção gráfica da revista, com a capa do número duplo 9/10.",
+          "Outra referência é a oficina recifense <a href=\"https://www.proceedings.blucher.com.br/article-details/o-grfico-amador-um-estudo-comparativo-entre-os-tipos-da-oficina-e-a-composio-tipogrfica-de-alguns-livros-33806\" rel=\"noopener noreferrer\">O Gráfico Amador</a>. Em <i>Pregão turístico do Recife</i> (1955), de João Cabral de Melo Neto, Aloísio Magalhães explora o contraste entre linhas e massas de tinta e incorpora a caligrafia à composição das páginas."
+        ],
+        null,
+        null,
+        ""
+      ],
+      [
+        "Cor e variação",
+        [
+          "Na configuração inicial do portal, duas figuras de cor quase preta e uma vermelha ocupam o fundo creme. A economia cromática remete à produção gráfica impressa, particularmente ao uso de poucas tintas em livros, revistas e cartazes.",
+          "A paleta ganha outras cores durante a navegação. A estrutura tipográfica das capas de <i>Crisis</i>, que se mantém reconhecível em diferentes combinações cromáticas, constitui uma das referências para pensar essa variação.",
+          "Nos tecidos de <a href=\"https://www.vam.ac.uk/articles/althea-mcnish-an-introduction\" rel=\"noopener noreferrer\">Althea McNish</a>, o ritmo dos motivos e os contrastes de cor organizam a superfície. Em <i>Golden Harvest</i>, comercializado em 1959, a artista reinterpretou os campos de trigo de Essex a partir de sua memória visual das plantações de cana-de-açúcar de Trinidad.",
+          "A permanência de elementos reconhecíveis em meio à variação é uma propriedade explorada em Fenda. Os contornos das figuras conferem unidade às diferentes configurações cromáticas.",
+          "O verde identifica a equipe; o rosa, as notícias; o azul, as publicações e os dados; o vermelho, a formação; e o amarelo, a divulgação científica. A apresentação do projeto utiliza um fundo escuro. O vermelho da matriz inicial e o vermelho das páginas de leitura têm funções distintas. Os valores cromáticos foram definidos especificamente para o RESUL."
+        ],
+        "swatches",
+        null,
+        "<figure class=\"graphic-diagram\"><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px\"><svg role=\"img\" aria-label=\"Cores iniciais\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg><svg role=\"img\" aria-label=\"Estudo cromático\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#205C56\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#2846A0\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#D8788D\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg></div><figcaption>Matriz original e estudo de variação com cores da paleta oficial; a segunda composição é um estudo, não uma tela do portal.</figcaption></figure>"
       ],
       [
         "Tipografia",
         [
-          "Archivo e Alegreya, as duas famílias tipográficas utilizadas no portal, foram desenvolvidas na Argentina. Archivo, da fundição Omnibus-Type, predomina nos títulos e nos elementos de navegação. Alegreya, desenhada por Juan Pablo del Peral, da Huerta Tipográfica, foi concebida para a leitura de textos extensos e predomina nas páginas de conteúdo. A distribuição das palavras na matriz aproxima-se da exploração espacial da escrita de Deisler e do tratamento tipográfico das capas de <i>Savacou</i> e <i>Crisis</i>. Nas páginas de leitura, Alegreya oferece outra escala e outra organização do texto.",
+          "Duas famílias tipográficas desenvolvidas na Argentina integram o sistema.",
+          "Archivo, da fundição Omnibus-Type, é utilizada nos títulos e nos elementos de navegação. Seus diferentes pesos permitem ajustar a escala e a densidade das palavras no interior das figuras.",
+          "Alegreya, desenhada por Juan Pablo del Peral, da Huerta Tipográfica, foi concebida para a leitura de textos extensos. Suas formas serifadas predominam nas páginas de conteúdo.",
           "Português, espanhol e inglês seguem os mesmos critérios tipográficos. As fontes são hospedadas pelo próprio portal. A cobertura dos símbolos do Alfabeto Fonético Internacional será examinada durante a preparação das publicações científicas."
-        ]
+        ],
+        null,
+        null,
+        "<figure class=\"graphic-diagram\"><div style=\"padding:8px 0\"><p style=\"font:800 clamp(24px,5vw,56px)/1.05 Archivo,sans-serif\">Archivo<br>A rede · Recursos</p><p style=\"margin-top:24px;font:400 clamp(22px,4vw,38px)/1.3 Alegreya,serif\">Alegreya<br>Estudos da linguagem na América Latina e no Caribe.</p></div><figcaption>Espécimes das duas famílias tipográficas hospedadas no portal.</figcaption></figure>"
       ],
       [
-        "Aplicações editoriais",
+        "Movimento",
         [
-          "O portal é a primeira aplicação de Fenda. Nas duas coleções editoriais previstas, será possível explorar a continuidade gráfica entre volumes e a variação das capas conforme o conteúdo, como se observa nas revistas <i>Amauta</i> e <i>Crisis</i>. A experiência de O Gráfico Amador oferece referências para o estudo da composição interna dos livros; a DIVEDCO, para o desenvolvimento dos materiais de divulgação. Essas aplicações ainda serão projetadas.",
-          "Esta página acompanhará o desenvolvimento da identidade gráfica, com a incorporação de estudos, exemplos de aplicação e reproduções autorizadas das obras de referência."
-        ]
+          "A transformação da matriz faz parte da experiência de navegação. A escolha entre os dois percursos reorganiza as figuras e redistribui os títulos. Quando uma seção é selecionada, sua cor se expande pela página.",
+          "A possibilidade de modificar uma imagem pela intervenção do leitor foi explorada por Alfredo Rostgaard em <a href=\"https://www.vam.ac.uk/articles/revolutionary-design-ospaaal-and-the-art-of-the-poster/\" rel=\"noopener noreferrer\"><i>Folding Nixon</i></a> (1972), cartaz produzido no contexto da <a href=\"https://www.vam.ac.uk/articles/solidarity-and-design-an-introduction-to-ospaaal\" rel=\"noopener noreferrer\">OSPAAAL</a>, em Cuba. A dobra do papel transforma um retrato de Nixon em uma figura vampiresca.",
+          "No ambiente digital do RESUL, a transformação da imagem tem uma função de orientação: acompanha a escolha do visitante e a passagem entre diferentes conjuntos de conteúdos.",
+          "Em dispositivos móveis, a composição assume configurações próprias, adaptadas às dimensões da tela."
+        ],
+        null,
+        null,
+        ""
+      ],
+      [
+        "Desdobramentos editoriais",
+        [
+          "A matriz de Fenda será desenvolvida para as duas coleções editoriais do RESUL, os materiais de formação e a divulgação científica.",
+          "A experimentação tipográfica de O Gráfico Amador e a diversidade composicional das capas de <i>Amauta</i> e <i>Crisis</i> oferecem referências para o estudo da organização interna dos livros e da continuidade gráfica entre os volumes de uma coleção.",
+          "Para os materiais de divulgação, uma das referências é a produção gráfica da <a href=\"https://sova.si.edu/record/nmah.ac.0615\" rel=\"noopener noreferrer\">División de Educación de la Comunidad (DIVEDCO)</a>, programa governamental criado em Porto Rico em 1949. No cartaz <a href=\"https://museocoleccion.uprrp.edu/objects/3130/modesta\" rel=\"noopener noreferrer\"><i>Modesta</i></a> (1956), Lorenzo Homar organiza a imagem, o título do filme e as informações sobre sua exibição em uma peça destinada à comunicação comunitária.",
+          "O RESUL tem como princípio a disponibilização de sua produção científica em acesso aberto. Nesse contexto, interessa também a experiência das <a href=\"https://www.memoriachilena.gob.cl/602/w3-article-94433.html\" rel=\"noopener noreferrer\">Ediciones Mimbre</a>, dirigidas por Guillermo Deisler, que distribuíam gratuitamente folhetos de poesia.",
+          "As aplicações editoriais de Fenda serão documentadas à medida que forem desenvolvidas. O trabalho de pesquisa visual tem entre suas fontes o <a href=\"https://designobjective.org/archive/\" rel=\"noopener noreferrer\">Design Objective Archive</a>, dedicado à documentação do patrimônio gráfico de Trinidad e Tobago.",
+          "A página reunirá progressivamente estudos composicionais, aplicações do sistema e reproduções autorizadas das obras de referência."
+        ],
+        null,
+        null,
+        ""
       ]
     ]
   },
   "es": {
     "meta": "Concepción e investigación visual",
-    "lead": "Desde dónde se mira",
+    "lead": "Fenda",
     "intro": [
-      "En <i>América invertida</i>, cuya versión más conocida data de 1943, Joaquín Torres García sitúa el sur en la parte superior del mapa. El cambio de orientación altera la lectura de una figura familiar. La propuesta de la Escuela del Sur, expuesta en <a href=\"https://icaa.mfah.org/s/es/item/1245960\" rel=\"noopener noreferrer\"><i>La Escuela del Sur</i></a>, interesa tanto por el gesto gráfico como por el debate sobre el lugar de América del Sur en la vida intelectual.",
-      "El RESUL investiga qué lugar ocupan las teorías y los conceptos desarrollados en América Latina y el Caribe en la formación universitaria de la propia región. En el portal, el cambio de orientación se explora mediante la reorganización de una misma matriz en dos recorridos de navegación.",
-      "Las referencias que se presentan a continuación permiten examinar procedimientos específicos de Fenda: el recorte, la relación entre tinta y papel, la organización espacial de la escritura y la variación de una composición. Otras conciernen a la edición y la circulación del conocimiento, dimensiones del proyecto que van más allá del diseño del portal. Las afinidades formales aquí descritas no constituyen por sí solas pruebas de influencia directa."
+      "La identidad gráfica del RESUL parte de una investigación sobre la producción visual latinoamericana y caribeña, especialmente la experimentación gráfica de revistas, talleres tipográficos y carteles del siglo XX."
     ],
     "sections": [
       [
         "Fenda",
         [
-          "La identidad gráfica del RESUL recibió el nombre de Fenda. En la matriz reproducida abajo, tres figuras irregulares están separadas por espacios vacíos. Cuatro recortes interiores dejan ver el fondo.",
-          "La disposición de las palabras sigue los contornos de las figuras. Algunos títulos ocupan los espacios entre ellas; otros rebasan sus límites. Diseñada para el RESUL, la matriz admite distintas configuraciones, exploradas inicialmente en la navegación del portal. El diseño podrá adaptarse a las dimensiones de libros, carteles y otros materiales."
+          "Tres figuras irregulares componen la matriz. Los espacios entre ellas forman un paso que atraviesa el diseño; cuatro recortes interiores dejan ver el fondo. Las palabras se distribuyen entre las figuras, siguen sus contornos y, en algunos puntos, rebasan sus límites.",
+          "Fenda se concibió como una identidad variable. La disposición de las figuras, la escala de los títulos y las combinaciones de colores pueden modificarse según el contenido y el soporte. Su primera aplicación es el portal del RESUL."
         ],
         "matrix",
-        "Matriz gráfica de Fenda."
+        "Matriz gráfica de Fenda.",
+        ""
       ],
       [
-        "El lenguaje gráfico de las publicaciones",
+        "Orientación",
         [
-          "En las cubiertas de <a href=\"https://www.museoreinasofia.es/exposicion/redes-vanguardia-amauta-america-latina-1926-1930/\" rel=\"noopener noreferrer\"><i>Amauta</i></a>, revista fundada por José Carlos Mariátegui en Lima en 1926, el dibujo y la tipografía dividen el papel en zonas de contraste. José Sabogal diseñó varias cubiertas, entre ellas la del número 26, de 1929. La comparación con Fenda se refiere a la economía de elementos: contornos marcados, zonas de tinta y fondo visible. El cambio de imágenes de un número a otro permite observar cómo una publicación conserva su identidad sin repetir la cubierta.",
-          "Las cubiertas de <a href=\"https://ahira.com.ar/revistas/crisis/\" rel=\"noopener noreferrer\"><i>Crisis</i></a>, revista argentina cuya primera etapa abarcó de 1973 a 1976, reservan un amplio espacio a la tipografía. Los títulos de los artículos participan en la composición y el color varía entre los números. En el RESUL, los títulos de navegación también forman parte del diseño: el cambio de recorrido redistribuye las palabras y el color distingue las secciones. En ambos casos, la organización gráfica da unidad a contenidos variables.",
-          "La revista caribeña <a href=\"https://chimurengachronic.co.za/savacou/\" rel=\"noopener noreferrer\"><i>Savacou</i></a>, fundada en 1970, permite examinar la relación entre el nombre de una publicación y su grafismo. El diseño de sus cubiertas, asociado al trabajo de Pat Bishop, integra letras y formas irregulares. La cubierta del número doble 11/12 ofrece un punto de comparación con Fenda, donde la posición de las palabras depende de los contornos y los intervalos del diseño. La revista también acogió la obra de Aubrey Williams, cuya pintura forma parte del repertorio visual del RESUL.",
-          "En <i>Pregão turístico do Recife</i> (1955), de João Cabral de Melo Neto, publicado por el taller <a href=\"https://www.proceedings.blucher.com.br/article-details/o-grfico-amador-um-estudo-comparativo-entre-os-tipos-da-oficina-e-a-composio-tipogrfica-de-alguns-livros-33806\" rel=\"noopener noreferrer\">O Gráfico Amador</a>, Aloísio Magalhães exploró el contraste entre líneas y masas de tinta e integró la caligrafía en la composición de la página. La experiencia del taller de Recife interesa al diseño de los libros del RESUL: la distribución del texto, las imágenes y los márgenes formará parte de la concepción de cada colección. En el portal, la escritura ya comparte el espacio compositivo de las figuras."
-        ]
-      ],
-      [
-        "Escritura, imagen y color",
-        [
-          "En <i>GRRR</i> (1969) y la antología <a href=\"https://www.bibliotecanacionaldigital.gob.cl/visor/BND%3A605077\" rel=\"noopener noreferrer\"><i>Poesía visiva en el mundo</i></a> (1972), <a href=\"https://guillermodeisler.cl/el-archivo/cronologia-biografica-del-artista-visual-guillermo-deisler/\" rel=\"noopener noreferrer\">Guillermo Deisler</a> investiga la escritura como materia visual. La posición de los signos y los intervalos entre ellos intervienen en la lectura. En Fenda, la escritura también forma parte de la estructura espacial: los títulos siguen las figuras y ocupan las zonas entre ellas. Las <a href=\"https://www.memoriachilena.gob.cl/602/w3-article-94433.html\" rel=\"noopener noreferrer\">Ediciones Mimbre</a>, que publicaron estos trabajos, distribuían gratuitamente folletos de poesía, otra dimensión de interés para el programa de acceso abierto del RESUL.",
-          "La pintura <a href=\"https://britishartstudies.ac.uk/issues/08/aubrey-williams/\" rel=\"noopener noreferrer\"><i>Olmec Maya – Now and Coming Time</i></a> (1985), de Aubrey Williams, distribuye marcas de distintos tamaños sobre campos irregulares de color. El pintor guyanés incorporó referencias a la arqueología mesoamericana en esta serie. La comparación con Fenda es compositiva: figuras de diferentes dimensiones y contornos ocupan una superficie común y los intervalos ayudan a distinguirlas. La matriz del portal traduce ese problema en tres masas de color plano, con recortes que dejan ver el fondo.",
-          "En los tejidos de <a href=\"https://www.vam.ac.uk/articles/althea-mcnish-an-introduction\" rel=\"noopener noreferrer\">Althea McNish</a>, el motivo se repite sobre la superficie. En <i>Golden Harvest</i>, comercializado en 1959, los tallos alargados y los contrastes de color dan ritmo al estampado. Los campos de trigo de Essex habían recordado a la artista las plantaciones de caña de azúcar de Trinidad. Fenda no reproduce un estampado textil: la afinidad reside en la distinción entre lo que permanece reconocible y lo que puede variar. En la matriz del RESUL, los contornos siguen siendo reconocibles mientras cambian la disposición y los colores.",
-          "El cartel <a href=\"https://museocoleccion.uprrp.edu/objects/3130/modesta\" rel=\"noopener noreferrer\"><i>Modesta</i></a> (1956), de Lorenzo Homar, anuncia una película sobre los derechos de las mujeres en una comunidad rural puertorriqueña. Producido en el contexto de la <a href=\"https://sova.si.edu/record/nmah.ac.0615\" rel=\"noopener noreferrer\">División de Educación de la Comunidad (DIVEDCO)</a>, reserva espacio para la información de la proyección y anuncia la entrada gratuita. La relación con el RESUL concierne a la organización gráfica de la comunicación pública: los materiales de divulgación deberán combinar imágenes, títulos e información práctica de manera que el contenido y las condiciones de acceso sean identificables. En el portal, la jerarquía entre títulos y texto de lectura ya distingue estas funciones.",
-          "En <a href=\"https://www.vam.ac.uk/articles/revolutionary-design-ospaaal-and-the-art-of-the-poster/\" rel=\"noopener noreferrer\"><i>Folding Nixon</i></a> (1972), Alfredo Rostgaard explora el pliegue del papel para transformar un retrato de Nixon en una figura vampírica. El cartel forma parte de la producción de la <a href=\"https://www.vam.ac.uk/articles/solidarity-and-design-an-introduction-to-ospaaal\" rel=\"noopener noreferrer\">Organización de Solidaridad de los Pueblos de África, Asia y América Latina (OSPAAAL)</a>, fundada en La Habana en 1966 en el contexto de la solidaridad política tricontinental. La acción de quien manipula el soporte modifica la imagen. En el portal del RESUL, la elección de un recorrido también reorganiza la composición; la transformación es digital y sirve a la navegación."
-        ]
-      ],
-      [
-        "Documentación y memoria",
-        [
-          "El <a href=\"https://designobjective.org/archive/\" rel=\"noopener noreferrer\">Design Objective Archive</a>, de Trinidad y Tobago, documenta la producción gráfica del país. Su pertinencia para la identidad del RESUL reside en el método de documentación: identificar obras, autores, soportes y fechas, preservando la procedencia de las referencias. La página de identidad deberá registrar también las versiones de la matriz y sus aplicaciones. El archivo es una referencia documental, sin atribuirle una influencia estilística específica."
-        ]
-      ],
-      [
-        "La navegación",
-        [
-          "El portal organiza sus contenidos en dos conjuntos. <strong>La red</strong> presenta el proyecto, su equipo y las noticias. <strong>Recursos</strong> reúne las publicaciones, los datos y el Atlas, la formación y la divulgación científica.",
-          "Al pasar de un conjunto al otro, las figuras de la matriz se reorganizan para dar cabida a los títulos. Al seleccionar una sección, su color se extiende por la página. En los dispositivos móviles, la disposición de formas y palabras se adapta a las dimensiones de la pantalla.",
-          "La alternancia entre los dos recorridos es la aplicación digital del problema de orientación y transformación presentado en las referencias visuales. La figura cambia de posición en función de la elección del visitante."
-        ]
-      ],
-      [
-        "Color",
-        [
-          "En la entrada del portal, dos figuras de color casi negro y una roja ocupan el fondo crema. La paleta incorpora otros colores en las páginas interiores.",
-          "El verde identifica al equipo; el rosa, las noticias; el azul, las publicaciones y los datos; el rojo, la formación; y el amarillo, la divulgación científica. La página del proyecto utiliza un fondo oscuro. Los dos tonos de rojo se destinan a la composición inicial y a las páginas de lectura.",
-          "El contraste inicial entre tinta oscura, rojo y fondo claro se aproxima a la economía cromática observada en las publicaciones impresas. La ampliación de la paleta distingue contenidos conservando los contornos de la matriz; esta variación se aproxima al problema gráfico observado en <i>Crisis</i> y los tejidos de McNish. Los valores cromáticos se definieron para el portal."
+          "En <i>América invertida</i>, dibujo cuya versión más conocida data de 1943, Joaquín Torres García sitúa el sur en la parte superior del mapa. El gesto altera la lectura de una imagen familiar y sintetiza la perspectiva que el artista uruguayo presentó en <a href=\"https://icaa.mfah.org/s/es/item/1245960\" rel=\"noopener noreferrer\"><i>La Escuela del Sur</i></a>.",
+          "La cuestión interesa al RESUL, que investiga el lugar que ocupan las teorías y los conceptos desarrollados en América Latina y el Caribe en la formación universitaria de la propia región.",
+          "El cambio de orientación es también un principio compositivo de Fenda. En el portal, una misma matriz adopta dos configuraciones, correspondientes a los recorridos de navegación <strong>La red</strong> y <strong>Recursos</strong>.",
+          "El primero presenta el proyecto, su equipo y las noticias. El segundo reúne las publicaciones, los datos y el Atlas, la formación y la divulgación científica."
         ],
-        "swatches"
+        null,
+        null,
+        "<figure class=\"graphic-diagram\"><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px\"><svg role=\"img\" aria-label=\"Matriz inicial\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg><svg role=\"img\" aria-label=\"Matriz reorganizada\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" style=\"transform-box:fill-box;transform-origin:center;transform:translate(75px,-20px) rotate(-10deg)\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" style=\"transform-box:fill-box;transform-origin:center;transform:translate(-65px,45px) rotate(11deg)\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" style=\"transform-box:fill-box;transform-origin:center;transform:translate(-10px,-70px) rotate(-12deg)\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg></div><figcaption>Estudio de la matriz: posición inicial y transformación de las tres figuras en la configuración de escritorio. <a href=\"../../index.html\">Experimentar la navegación.</a></figcaption></figure>"
+      ],
+      [
+        "Recorte y contraforma",
+        [
+          "El diseño de las figuras explora el contraste entre zonas llenas y vacías. La irregularidad de los contornos permite acercar y separar las formas, dar cabida a las palabras y establecer distintas proporciones entre los elementos de la composición.",
+          "Entre las referencias gráficas están las cubiertas de <a href=\"https://www.museoreinasofia.es/exposicion/redes-vanguardia-amauta-america-latina-1926-1930/\" rel=\"noopener noreferrer\"><i>Amauta</i></a>, revista peruana fundada por José Carlos Mariátegui en 1926. En los dibujos de José Sabogal, como el de la cubierta del número 26, de 1929, los contornos marcados y las zonas de tinta contrastan con el fondo del papel.",
+          "La distribución de masas irregulares de color está presente también en la pintura de Aubrey Williams. En <a href=\"https://britishartstudies.ac.uk/issues/08/aubrey-williams/\" rel=\"noopener noreferrer\"><i>Olmec Maya – Now and Coming Time</i></a> (1985), el artista guyanés distribuye marcas y figuras de distintos tamaños sobre una superficie cromática discontinua.",
+          "En Fenda, este problema compositivo se explora mediante tres masas de color plano. Las incisiones interrumpen las zonas llenas y hacen del fondo un elemento activo del diseño."
+        ],
+        null,
+        null,
+        "<figure class=\"graphic-diagram\"><svg role=\"img\" aria-label=\"Detalle de recorte interior\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewBox=\"120 35 265 185\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg><figcaption>Detalle ampliado de una contraforma de la matriz original.</figcaption></figure>"
+      ],
+      [
+        "Escritura y grafismo",
+        [
+          "Los títulos del portal forman parte de la matriz gráfica. La posición de las palabras responde a los contornos de las figuras, los espacios entre ellas y las proporciones de la composición.",
+          "La exploración visual de la escritura encuentra referencias en la obra de <a href=\"https://guillermodeisler.cl/el-archivo/cronologia-biografica-del-artista-visual-guillermo-deisler/\" rel=\"noopener noreferrer\">Guillermo Deisler</a>, en particular en <i>GRRR</i> (1969) y en la antología <a href=\"https://www.bibliotecanacionaldigital.gob.cl/visor/BND%3A605077\" rel=\"noopener noreferrer\"><i>Poesía visiva en el mundo</i></a> (1972). La disposición de los signos y los espacios en la página participa en la construcción del sentido.",
+          "La tipografía también cumple una función gráfica en las cubiertas de las revistas <a href=\"https://ahira.com.ar/revistas/crisis/\" rel=\"noopener noreferrer\"><i>Crisis</i></a>, de Argentina, y <a href=\"https://chimurengachronic.co.za/savacou/\" rel=\"noopener noreferrer\"><i>Savacou</i></a>, del Caribe. En <i>Crisis</i>, los títulos de los artículos forman parte de la composición de la cubierta. En <i>Savacou</i>, cuyo proyecto gráfico incluye el trabajo de la artista trinitaria Pat Bishop, letras y formas irregulares comparten la superficie impresa, como en la cubierta del número doble 11/12. Aubrey Williams también participó en el diseño de la revista con la cubierta del número doble 9/10.",
+          "Otra referencia es el taller de Recife <a href=\"https://www.proceedings.blucher.com.br/article-details/o-grfico-amador-um-estudo-comparativo-entre-os-tipos-da-oficina-e-a-composio-tipogrfica-de-alguns-livros-33806\" rel=\"noopener noreferrer\">O Gráfico Amador</a>. En <i>Pregão turístico do Recife</i> (1955), de João Cabral de Melo Neto, Aloísio Magalhães explora el contraste entre líneas y masas de tinta e incorpora la caligrafía a la composición de las páginas."
+        ],
+        null,
+        null,
+        ""
+      ],
+      [
+        "Color y variación",
+        [
+          "En la configuración inicial del portal, dos figuras de color casi negro y una roja ocupan el fondo crema. La economía cromática remite a la producción gráfica impresa, particularmente al uso de pocas tintas en libros, revistas y carteles.",
+          "La paleta incorpora otros colores durante la navegación. La estructura tipográfica de las cubiertas de <i>Crisis</i>, reconocible en distintas combinaciones cromáticas, constituye una de las referencias para pensar esa variación.",
+          "En los tejidos de <a href=\"https://www.vam.ac.uk/articles/althea-mcnish-an-introduction\" rel=\"noopener noreferrer\">Althea McNish</a>, el ritmo de los motivos y los contrastes de color organizan la superficie. En <i>Golden Harvest</i>, comercializado en 1959, la artista reinterpretó los campos de trigo de Essex a partir de su memoria visual de las plantaciones de caña de azúcar de Trinidad.",
+          "La permanencia de elementos reconocibles en medio de la variación es una propiedad explorada en Fenda. Los contornos de las figuras dan unidad a las distintas configuraciones cromáticas.",
+          "El verde identifica al equipo; el rosa, las noticias; el azul, las publicaciones y los datos; el rojo, la formación; y el amarillo, la divulgación científica. La presentación del proyecto utiliza un fondo oscuro. El rojo de la matriz inicial y el rojo de las páginas de lectura cumplen funciones distintas. Los valores cromáticos se definieron específicamente para el RESUL."
+        ],
+        "swatches",
+        null,
+        "<figure class=\"graphic-diagram\"><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px\"><svg role=\"img\" aria-label=\"Colores iniciales\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg><svg role=\"img\" aria-label=\"Estudio cromático\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#205C56\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#2846A0\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#D8788D\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg></div><figcaption>Matriz original y estudio de variación con colores de la paleta oficial; la segunda composición es un estudio, no una pantalla del portal.</figcaption></figure>"
       ],
       [
         "Tipografía",
         [
-          "Archivo y Alegreya, las dos familias tipográficas del portal, se desarrollaron en Argentina. Archivo, de la fundición Omnibus-Type, predomina en los títulos y los elementos de navegación. Alegreya, diseñada por Juan Pablo del Peral, de Huerta Tipográfica, fue concebida para la lectura de textos extensos y predomina en las páginas de contenido. La distribución de las palabras en la matriz se aproxima a la exploración espacial de la escritura de Deisler y al tratamiento tipográfico de las cubiertas de <i>Savacou</i> y <i>Crisis</i>. En las páginas de lectura, Alegreya ofrece otra escala y organización del texto.",
+          "Dos familias tipográficas desarrolladas en Argentina forman parte del sistema.",
+          "Archivo, de la fundición Omnibus-Type, se utiliza en los títulos y los elementos de navegación. Sus distintos pesos permiten ajustar la escala y la densidad de las palabras dentro de las figuras.",
+          "Alegreya, diseñada por Juan Pablo del Peral, de Huerta Tipográfica, se concibió para la lectura de textos extensos. Sus formas con serifa predominan en las páginas de contenido.",
           "El portugués, el español y el inglés siguen los mismos criterios tipográficos. Las fuentes se alojan en el propio portal. La cobertura de los símbolos del Alfabeto Fonético Internacional se examinará durante la preparación de las publicaciones científicas."
-        ]
+        ],
+        null,
+        null,
+        "<figure class=\"graphic-diagram\"><div style=\"padding:8px 0\"><p style=\"font:800 clamp(24px,5vw,56px)/1.05 Archivo,sans-serif\">Archivo<br>La red · Recursos</p><p style=\"margin-top:24px;font:400 clamp(22px,4vw,38px)/1.3 Alegreya,serif\">Alegreya<br>Estudios del lenguaje en América Latina y el Caribe.</p></div><figcaption>Muestras de las dos familias tipográficas alojadas en el portal.</figcaption></figure>"
       ],
       [
-        "Aplicaciones editoriales",
+        "Movimiento",
         [
-          "El portal es la primera aplicación de Fenda. En las dos colecciones editoriales previstas se podrá explorar la continuidad gráfica entre volúmenes y la variación de las cubiertas según el contenido, como se observa en las revistas <i>Amauta</i> y <i>Crisis</i>. La experiencia de O Gráfico Amador ofrece referencias para estudiar la composición interior de los libros; la DIVEDCO, para desarrollar los materiales de divulgación. Estas aplicaciones aún están por diseñar.",
-          "Esta página documentará el desarrollo de la identidad gráfica e incorporará estudios, ejemplos de aplicación y reproducciones autorizadas de las obras de referencia."
-        ]
+          "La transformación de la matriz forma parte de la navegación. La elección entre los dos recorridos reorganiza las figuras y redistribuye los títulos. Al seleccionar una sección, su color se extiende por la página.",
+          "La posibilidad de modificar una imagen mediante la intervención del lector fue explorada por Alfredo Rostgaard en <a href=\"https://www.vam.ac.uk/articles/revolutionary-design-ospaaal-and-the-art-of-the-poster/\" rel=\"noopener noreferrer\"><i>Folding Nixon</i></a> (1972), cartel producido en el contexto de la <a href=\"https://www.vam.ac.uk/articles/solidarity-and-design-an-introduction-to-ospaaal\" rel=\"noopener noreferrer\">OSPAAAL</a>, en Cuba. El pliegue del papel transforma un retrato de Nixon en una figura vampírica.",
+          "En el entorno digital del RESUL, la transformación de la imagen cumple una función de orientación: acompaña la elección del visitante y el paso entre distintos conjuntos de contenidos.",
+          "En dispositivos móviles, la composición adopta configuraciones propias, adaptadas a las dimensiones de la pantalla."
+        ],
+        null,
+        null,
+        ""
+      ],
+      [
+        "Desarrollos editoriales",
+        [
+          "La matriz de Fenda se desarrollará para las dos colecciones editoriales del RESUL, los materiales de formación y la divulgación científica.",
+          "La experimentación tipográfica de O Gráfico Amador y la diversidad compositiva de las cubiertas de <i>Amauta</i> y <i>Crisis</i> ofrecen referencias para estudiar la organización interna de los libros y la continuidad gráfica entre los volúmenes de una colección.",
+          "Para los materiales de divulgación, una de las referencias es la producción gráfica de la <a href=\"https://sova.si.edu/record/nmah.ac.0615\" rel=\"noopener noreferrer\">División de Educación de la Comunidad (DIVEDCO)</a>, programa gubernamental creado en Puerto Rico en 1949. En el cartel <a href=\"https://museocoleccion.uprrp.edu/objects/3130/modesta\" rel=\"noopener noreferrer\"><i>Modesta</i></a> (1956), Lorenzo Homar organiza la imagen, el título de la película y la información sobre su proyección en una pieza destinada a la comunicación comunitaria.",
+          "El RESUL tiene como principio poner su producción científica a disposición en acceso abierto. En este contexto interesa también la experiencia de las <a href=\"https://www.memoriachilena.gob.cl/602/w3-article-94433.html\" rel=\"noopener noreferrer\">Ediciones Mimbre</a>, dirigidas por Guillermo Deisler, que distribuían gratuitamente folletos de poesía.",
+          "Las aplicaciones editoriales de Fenda se documentarán a medida que se desarrollen. La investigación visual tiene entre sus fuentes el <a href=\"https://designobjective.org/archive/\" rel=\"noopener noreferrer\">Design Objective Archive</a>, dedicado a documentar el patrimonio gráfico de Trinidad y Tobago.",
+          "La página reunirá progresivamente estudios compositivos, aplicaciones del sistema y reproducciones autorizadas de las obras de referencia."
+        ],
+        null,
+        null,
+        ""
       ]
     ]
   },
   "en": {
     "meta": "Design and visual research",
-    "lead": "Where we look from",
+    "lead": "Fenda",
     "intro": [
-      "In <i>América invertida</i>, whose best-known version dates from 1943, Joaquín Torres García places south at the top of the map. Changing its orientation alters the reading of a familiar figure. The School of the South, set out in <a href=\"https://icaa.mfah.org/s/es/item/1245960\" rel=\"noopener noreferrer\"><i>La Escuela del Sur</i></a>, is pertinent both for this graphic gesture and for its questioning of South America's place in intellectual life.",
-      "RESUL investigates the place of theories and concepts developed in Latin America and the Caribbean in university education within the region itself. The portal explores changes of orientation by rearranging a single graphic matrix into two navigation paths.",
-      "The references below help examine specific procedures in Fenda: cut-outs, the relation between ink and paper, the spatial arrangement of writing and variations on a composition. Others concern publishing and the circulation of knowledge, aspects of the project beyond the design of the portal. The formal parallels described here do not in themselves establish direct influence."
+      "RESUL's visual identity draws on research into Latin American and Caribbean visual production, particularly the graphic experimentation of twentieth-century journals, printing workshops and posters."
     ],
     "sections": [
       [
         "Fenda",
         [
-          "RESUL's visual identity is called Fenda. In the matrix shown below, three irregular shapes are separated by open spaces. Four internal cut-outs reveal the background.",
-          "The arrangement of words follows the contours of the shapes. Some headings occupy the spaces between them; others extend beyond their edges. Designed for RESUL, the matrix lends itself to different arrangements, first explored in the portal's navigation. It can be adapted to the dimensions of books, posters and other materials."
+          "Three irregular shapes make up the matrix. The spaces between them form a passage through the design; four internal cut-outs reveal the background. Words are arranged among the shapes, follow their outlines and, in places, extend beyond their edges.",
+          "Fenda was conceived as a variable identity. The arrangement of shapes, the scale of headings and combinations of colours can change according to content and medium. Its first application is the RESUL portal."
         ],
         "matrix",
-        "Fenda's graphic matrix."
+        "Fenda's graphic matrix.",
+        ""
       ],
       [
-        "The graphic language of publications",
+        "Orientation",
         [
-          "On the covers of <a href=\"https://www.museoreinasofia.es/exposicion/redes-vanguardia-amauta-america-latina-1926-1930/\" rel=\"noopener noreferrer\"><i>Amauta</i></a>, founded by José Carlos Mariátegui in Lima in 1926, illustration and typography divide the paper into contrasting areas. José Sabogal designed several covers, including issue 26 in 1929. The comparison with Fenda concerns economy of elements: defined outlines, areas of ink and exposed ground. Changing the images from issue to issue also shows how a publication retains its identity without repeating the cover.",
-          "The covers of <a href=\"https://ahira.com.ar/revistas/crisis/\" rel=\"noopener noreferrer\"><i>Crisis</i></a>, an Argentine journal whose first period ran from 1973 to 1976, give typography considerable space. Article titles form part of the composition, and colour varies across issues. In RESUL, navigation headings likewise form part of the design: changing paths redistributes words, while colour distinguishes sections. In both cases the graphic structure gives unity to changing content.",
-          "The Caribbean journal <a href=\"https://chimurengachronic.co.za/savacou/\" rel=\"noopener noreferrer\"><i>Savacou</i></a>, founded in 1970, offers material for examining how a publication's name relates to its graphic forms. Its cover design, associated with Pat Bishop's work, integrates lettering and irregular shapes. The cover of double issue 11/12 offers a comparison with Fenda, where word placement responds to the outlines and spaces of the design. The journal also featured the work of Aubrey Williams, whose painting forms part of RESUL's visual repertoire.",
-          "In João Cabral de Melo Neto's <i>Pregão turístico do Recife</i> (1955), published by <a href=\"https://www.proceedings.blucher.com.br/article-details/o-grfico-amador-um-estudo-comparativo-entre-os-tipos-da-oficina-e-a-composio-tipogrfica-de-alguns-livros-33806\" rel=\"noopener noreferrer\">O Gráfico Amador</a>, Aloísio Magalhães explored contrasts between lines and masses of ink and integrated calligraphy into the page composition. The Recife workshop is relevant to the design of RESUL's books: the distribution of text, images and margins will be part of each series' design. On the portal, writing already shares the compositional space of the shapes."
-        ]
-      ],
-      [
-        "Writing, image and colour",
-        [
-          "In <i>GRRR</i> (1969) and the anthology <a href=\"https://www.bibliotecanacionaldigital.gob.cl/visor/BND%3A605077\" rel=\"noopener noreferrer\"><i>Poesía visiva en el mundo</i></a> (1972), <a href=\"https://guillermodeisler.cl/el-archivo/cronologia-biografica-del-artista-visual-guillermo-deisler/\" rel=\"noopener noreferrer\">Guillermo Deisler</a> explores writing as visual material. The placement of signs and the spaces between them affect reading. In Fenda, writing also forms part of the spatial structure: headings follow the shapes and occupy the areas between them. <a href=\"https://www.memoriachilena.gob.cl/602/w3-article-94433.html\" rel=\"noopener noreferrer\">Ediciones Mimbre</a>, which published these works, distributed poetry pamphlets free of charge, a further point of interest for RESUL's open access programme.",
-          "Aubrey Williams's painting <a href=\"https://britishartstudies.ac.uk/issues/08/aubrey-williams/\" rel=\"noopener noreferrer\"><i>Olmec Maya – Now and Coming Time</i></a> (1985) distributes marks of different sizes across irregular colour fields. The Guyanese painter incorporated references to Mesoamerican archaeology in this series. The comparison with Fenda is compositional: figures of different sizes and outlines occupy a common surface, with intervals helping distinguish them. The portal's matrix addresses this problem through three flat masses of colour and cut-outs that reveal the ground.",
-          "In <a href=\"https://www.vam.ac.uk/articles/althea-mcnish-an-introduction\" rel=\"noopener noreferrer\">Althea McNish</a>'s textiles, motifs repeat across the surface. In <i>Golden Harvest</i>, commercially produced in 1959, elongated stalks and colour contrasts give rhythm to the pattern. The wheat fields of Essex had reminded the artist of Trinidad's sugar cane plantations. Fenda is not a textile pattern: the parallel lies in distinguishing what remains recognisable from what can vary. In RESUL's matrix, the outlines remain recognisable as their arrangement and colours change.",
-          "Lorenzo Homar's poster <a href=\"https://museocoleccion.uprrp.edu/objects/3130/modesta\" rel=\"noopener noreferrer\"><i>Modesta</i></a> (1956) advertises a film about women's rights in a rural Puerto Rican community. Produced in the context of the <a href=\"https://sova.si.edu/record/nmah.ac.0615\" rel=\"noopener noreferrer\">División de Educación de la Comunidad (DIVEDCO)</a>, it reserves space for screening details and advertises free admission. The connection with RESUL concerns the graphic organisation of public communication: outreach materials should combine images, headings and practical information so that content and access conditions are identifiable. On the portal, the hierarchy between headings and reading text already distinguishes these functions.",
-          "In <a href=\"https://www.vam.ac.uk/articles/revolutionary-design-ospaaal-and-the-art-of-the-poster/\" rel=\"noopener noreferrer\"><i>Folding Nixon</i></a> (1972), Alfredo Rostgaard explores folding paper to turn a portrait of Nixon into a vampire-like figure. The poster belongs to the work of the <a href=\"https://www.vam.ac.uk/articles/solidarity-and-design-an-introduction-to-ospaaal\" rel=\"noopener noreferrer\">Organisation of Solidarity with the Peoples of Africa, Asia and Latin America (OSPAAAL)</a>, founded in Havana in 1966 in the context of tricontinental political solidarity. The action of the person handling the medium changes the image. On RESUL's portal, choosing a path also rearranges the composition; the transformation is digital and serves navigation."
-        ]
-      ],
-      [
-        "Documentation and memory",
-        [
-          "The <a href=\"https://designobjective.org/archive/\" rel=\"noopener noreferrer\">Design Objective Archive</a> in Trinidad and Tobago documents the country's graphic design. Its relevance to RESUL's identity lies in its method of documentation: identifying works, authors, media and dates while preserving the provenance of references. The identity page should also record versions of the matrix and its applications. The archive is a documentary reference, without attributing a specific stylistic influence to it."
-        ]
-      ],
-      [
-        "Navigation",
-        [
-          "The portal organises its contents into two groups. <strong>The network</strong> presents the project, its team and news. <strong>Resources</strong> brings together publications, data and the Atlas, training and science outreach.",
-          "When moving between these groups, the shapes in the matrix rearrange themselves to accommodate the headings. Selecting a section expands its colour across the page. On mobile devices, the arrangement of shapes and words adapts to the dimensions of the screen.",
-          "Alternating between the two paths is the digital application of the questions of orientation and transformation discussed in the visual references. The figure changes position according to the visitor's choice."
-        ]
-      ],
-      [
-        "Colour",
-        [
-          "On the portal's landing page, two near-black shapes and a red one sit against a cream background. The palette expands on the interior pages.",
-          "Green identifies the team; pink, news; blue, publications and data; red, training; and yellow, science outreach. The project page uses a dark background. The two shades of red serve the initial composition and the reading pages respectively.",
-          "The initial contrast between dark ink, red and a light ground recalls the economy of colour in printed publications. The expanded palette distinguishes content while retaining the matrix's outlines; this variation recalls the graphic question observed in <i>Crisis</i> and McNish's textiles. The colour values were defined for the portal."
+          "In <i>América invertida</i>, a drawing whose best-known version dates from 1943, Joaquín Torres García places south at the top of the map. The gesture changes the reading of a familiar image and distils the perspective the Uruguayan artist set out in <a href=\"https://icaa.mfah.org/s/es/item/1245960\" rel=\"noopener noreferrer\"><i>La Escuela del Sur</i></a>.",
+          "The question is pertinent to RESUL, which investigates the place of theories and concepts developed in Latin America and the Caribbean in university education within the region itself.",
+          "Changing orientation is also a compositional principle of Fenda. On the portal, a single matrix takes on two configurations, corresponding to the navigation paths <strong>The network</strong> and <strong>Resources</strong>.",
+          "The first presents the project, its team and news. The second brings together publications, data and the Atlas, training and science outreach."
         ],
-        "swatches"
+        null,
+        null,
+        "<figure class=\"graphic-diagram\"><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px\"><svg role=\"img\" aria-label=\"Initial matrix\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg><svg role=\"img\" aria-label=\"Rearranged matrix\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" style=\"transform-box:fill-box;transform-origin:center;transform:translate(75px,-20px) rotate(-10deg)\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" style=\"transform-box:fill-box;transform-origin:center;transform:translate(-65px,45px) rotate(11deg)\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" style=\"transform-box:fill-box;transform-origin:center;transform:translate(-10px,-70px) rotate(-12deg)\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg></div><figcaption>Matrix study: initial position and transformation of the three shapes in the desktop configuration. <a href=\"../../index.html\">Explore the navigation.</a></figcaption></figure>"
+      ],
+      [
+        "Cut-outs and counterforms",
+        [
+          "The shapes explore the contrast between filled and empty areas. Their irregular outlines allow forms to be brought together or separated, accommodate words and establish different proportions among the elements of the composition.",
+          "Graphic references include the covers of <a href=\"https://www.museoreinasofia.es/exposicion/redes-vanguardia-amauta-america-latina-1926-1930/\" rel=\"noopener noreferrer\"><i>Amauta</i></a>, the Peruvian journal founded by José Carlos Mariátegui in 1926. In José Sabogal's designs, such as the cover of issue 26 in 1929, defined outlines and areas of ink contrast with the paper ground.",
+          "Irregular masses of colour also feature in Aubrey Williams's painting. In <a href=\"https://britishartstudies.ac.uk/issues/08/aubrey-williams/\" rel=\"noopener noreferrer\"><i>Olmec Maya – Now and Coming Time</i></a> (1985), the Guyanese artist distributes marks and shapes of different sizes across a discontinuous field of colour.",
+          "Fenda explores this compositional problem through three flat masses of colour. The cut-outs interrupt the filled areas and make the ground an active element of the design."
+        ],
+        null,
+        null,
+        "<figure class=\"graphic-diagram\"><svg role=\"img\" aria-label=\"Detail of an internal cut-out\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewBox=\"120 35 265 185\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg><figcaption>Enlarged detail of a counterform in the original matrix.</figcaption></figure>"
+      ],
+      [
+        "Writing and graphic form",
+        [
+          "The portal headings form part of the graphic matrix. Word placement responds to the outlines of the shapes, the spaces between them and the proportions of the composition.",
+          "The visual exploration of writing finds references in the work of <a href=\"https://guillermodeisler.cl/el-archivo/cronologia-biografica-del-artista-visual-guillermo-deisler/\" rel=\"noopener noreferrer\">Guillermo Deisler</a>, particularly <i>GRRR</i> (1969) and the anthology <a href=\"https://www.bibliotecanacionaldigital.gob.cl/visor/BND%3A605077\" rel=\"noopener noreferrer\"><i>Poesía visiva en el mundo</i></a> (1972). The arrangement of signs and spaces on the page contributes to meaning.",
+          "Typography also plays a graphic role on the covers of <a href=\"https://ahira.com.ar/revistas/crisis/\" rel=\"noopener noreferrer\"><i>Crisis</i></a> from Argentina and <a href=\"https://chimurengachronic.co.za/savacou/\" rel=\"noopener noreferrer\"><i>Savacou</i></a> from the Caribbean. In <i>Crisis</i>, article titles form part of the cover composition. In <i>Savacou</i>, whose graphic design includes the work of Trinidadian artist Pat Bishop, letters and irregular shapes share the printed surface, as on the cover of double issue 11/12. Aubrey Williams also contributed to the journal's graphic production with the cover of double issue 9/10.",
+          "Another reference is the Recife workshop <a href=\"https://www.proceedings.blucher.com.br/article-details/o-grfico-amador-um-estudo-comparativo-entre-os-tipos-da-oficina-e-a-composio-tipogrfica-de-alguns-livros-33806\" rel=\"noopener noreferrer\">O Gráfico Amador</a>. In João Cabral de Melo Neto's <i>Pregão turístico do Recife</i> (1955), Aloísio Magalhães explores the contrast between lines and masses of ink and incorporates calligraphy into the page composition."
+        ],
+        null,
+        null,
+        ""
+      ],
+      [
+        "Colour and variation",
+        [
+          "In the portal's initial configuration, two near-black shapes and a red one sit against a cream ground. The economical use of colour recalls printed graphic production, particularly the use of a few inks in books, journals and posters.",
+          "The palette expands during navigation. The typographic structure of <i>Crisis</i> covers, recognisable across different colour combinations, is one reference for this variation.",
+          "In <a href=\"https://www.vam.ac.uk/articles/althea-mcnish-an-introduction\" rel=\"noopener noreferrer\">Althea McNish</a>'s textiles, the rhythm of motifs and colour contrasts organise the surface. In <i>Golden Harvest</i>, commercially produced in 1959, the artist reinterpreted the wheat fields of Essex through her visual memory of Trinidad's sugar cane plantations.",
+          "Fenda explores the retention of recognisable elements across variations. The outlines of the shapes give unity to different colour configurations.",
+          "Green identifies the team; pink, news; blue, publications and data; red, training; and yellow, science outreach. The project presentation uses a dark ground. The red of the initial matrix and the red of the reading pages serve distinct functions. The colour values were defined specifically for RESUL."
+        ],
+        "swatches",
+        null,
+        "<figure class=\"graphic-diagram\"><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px\"><svg role=\"img\" aria-label=\"Initial colours\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#1c1b19\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#1c1b19\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#c63b28\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg><svg role=\"img\" aria-label=\"Colour study\" class=\"diagram-matrix\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"0 0 1050 680\">\n<!-- Three original irregular incisions, neither icon nor diagram. The empty band is the shared reading path. -->\n<path fill=\"#205C56\" d=\"M78 109 L407 22 506 104 446 178 342 195 284 264 129 248 39 305 45 188Z M195 112 L278 84 306 99 249 138 199 146Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#2846A0\" d=\"M487 100 L865 40 1018 170 926 246 802 204 690 270 522 241 470 294 405 255 492 181Z M656 133 L773 99 823 136 764 161 693 149Z\" fill-rule=\"evenodd\"></path>\n<path fill=\"#D8788D\" d=\"M38 366 L181 289 335 311 405 260 491 316 588 288 735 327 849 275 1024 330 980 483 869 520 775 491 622 569 498 544 394 650 285 552 146 595 77 510Z M272 374 L371 333 455 375 506 358 573 380 521 423 455 413 391 468 324 444Z M746 392 L837 350 886 373 857 414 779 434Z\" fill-rule=\"evenodd\"></path>\n<!-- ink flecks as registration texture, deliberately sparse -->\n<path d=\"M105 149l34 -10 6 5 -32 13z M91 157l-9 5 7 7 13-7z M873 72l28 8 -5 6 -30-6z M946 441l16-9 5 6 -22 10z M301 566l22-14 5 5 -23 15z\" fill=\"#f4f1e8\" opacity=\".68\"></path>\n</svg></div><figcaption>Original matrix and a variation study using colours from the official palette; the second composition is a study, not a portal screen.</figcaption></figure>"
       ],
       [
         "Typography",
         [
-          "Archivo and Alegreya, the two type families used on the portal, were developed in Argentina. Archivo, from the Omnibus-Type foundry, predominates in headings and navigation. Alegreya, designed by Juan Pablo del Peral of Huerta Tipográfica, was conceived for sustained reading and predominates on content pages. The placement of words in the matrix recalls Deisler's spatial exploration of writing and the typographic treatment of <i>Savacou</i> and <i>Crisis</i> covers. On reading pages, Alegreya provides a different scale and organisation of text.",
+          "Two type families developed in Argentina form part of the system.",
+          "Archivo, from the Omnibus-Type foundry, is used in headings and navigation elements. Its different weights allow the scale and density of words within the shapes to be adjusted.",
+          "Alegreya, designed by Juan Pablo del Peral of Huerta Tipográfica, was conceived for sustained reading. Its serif forms predominate on content pages.",
           "Portuguese, Spanish and English follow the same typographic conventions. The fonts are hosted by the portal itself. Coverage of International Phonetic Alphabet symbols will be assessed when preparing the scientific publications."
-        ]
+        ],
+        null,
+        null,
+        "<figure class=\"graphic-diagram\"><div style=\"padding:8px 0\"><p style=\"font:800 clamp(24px,5vw,56px)/1.05 Archivo,sans-serif\">Archivo<br>The network · Resources</p><p style=\"margin-top:24px;font:400 clamp(22px,4vw,38px)/1.3 Alegreya,serif\">Alegreya<br>Language studies in Latin America and the Caribbean.</p></div><figcaption>Specimens of the two type families hosted on the portal.</figcaption></figure>"
+      ],
+      [
+        "Movement",
+        [
+          "The transformation of the matrix is part of the navigation experience. Choosing between the two paths rearranges the shapes and redistributes the headings. Selecting a section expands its colour across the page.",
+          "Alfredo Rostgaard explored the possibility of modifying an image through the reader's intervention in <a href=\"https://www.vam.ac.uk/articles/revolutionary-design-ospaaal-and-the-art-of-the-poster/\" rel=\"noopener noreferrer\"><i>Folding Nixon</i></a> (1972), a poster produced in the context of <a href=\"https://www.vam.ac.uk/articles/solidarity-and-design-an-introduction-to-ospaaal\" rel=\"noopener noreferrer\">OSPAAAL</a> in Cuba. Folding the paper turns a portrait of Nixon into a vampire-like figure.",
+          "In RESUL's digital environment, the transformation of the image guides the visitor's choice and movement between different groups of content.",
+          "On mobile devices, the composition takes on configurations adapted to the dimensions of the screen."
+        ],
+        null,
+        null,
+        ""
       ],
       [
         "Publishing applications",
         [
-          "The portal is Fenda's first application. The two planned publication series will offer scope to explore graphic continuity between volumes and cover variations according to content, as seen in the journals <i>Amauta</i> and <i>Crisis</i>. O Gráfico Amador provides references for studying book interiors; DIVEDCO, for developing outreach materials. These applications remain to be designed.",
-          "This page will document the development of the visual identity, incorporating design studies, examples of applications and authorised reproductions of reference works."
-        ]
+          "Fenda's matrix will be developed for RESUL's two publication series, training materials and science outreach.",
+          "The typographic experimentation of O Gráfico Amador and the compositional variety of <i>Amauta</i> and <i>Crisis</i> covers provide references for studying book interiors and graphic continuity between volumes in a series.",
+          "For outreach materials, one reference is the graphic production of the <a href=\"https://sova.si.edu/record/nmah.ac.0615\" rel=\"noopener noreferrer\">División de Educación de la Comunidad (DIVEDCO)</a>, a government programme established in Puerto Rico in 1949. In the poster <a href=\"https://museocoleccion.uprrp.edu/objects/3130/modesta\" rel=\"noopener noreferrer\"><i>Modesta</i></a> (1956), Lorenzo Homar arranges the image, film title and screening information in a piece designed for community communication.",
+          "Making its scientific output openly accessible is a principle of RESUL. In this context, the experience of <a href=\"https://www.memoriachilena.gob.cl/602/w3-article-94433.html\" rel=\"noopener noreferrer\">Ediciones Mimbre</a>, directed by Guillermo Deisler, which distributed poetry pamphlets free of charge, is also of interest.",
+          "Fenda's publishing applications will be documented as they develop. The sources for the visual research include the <a href=\"https://designobjective.org/archive/\" rel=\"noopener noreferrer\">Design Objective Archive</a>, devoted to documenting the graphic heritage of Trinidad and Tobago.",
+          "This page will progressively bring together compositional studies, applications of the system and authorised reproductions of reference works."
+        ],
+        null,
+        null,
+        ""
       ]
     ]
   }

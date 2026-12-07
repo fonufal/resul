@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Fenda — apresentação do projeto gráfico
+- Redação autoral aprovada pela coordenação, organizada por decisões de design, em PT/ES/EN. Mantidas as 11 referências e os 15 endereços documentais; recuperadas as capas 11/12 e 9/10 de Savacou, os dois vermelhos e o princípio do acesso aberto. Demonstrações derivadas da matriz original (transformação desktop, contraforma ampliada, estudo cromático explicitamente identificado e espécimes Archivo/Alegreya); sem reproduções de terceiros. Catálogo, gerador e páginas sincronizados; validação estática de paridade e links preservados; execução integral e testes de navegador pendentes.
+
 ## 07.12.2026 · Delimitação das referências da identidade
 - Retirada, por determinação da coordenação, a referência a New World Quarterly da página de identidade gráfica em PT/ES/EN, por não apresentar relação formal específica demonstrada com Fenda. Catálogo e páginas atualizados conjuntamente. Preservados os demais conteúdos e a composição gráfica. Validação estática pontual.
 

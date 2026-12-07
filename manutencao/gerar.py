@@ -169,6 +169,7 @@ def makecontent(k,lang):
    h,ps=item[:2]; kind=item[2] if len(item)>2 else None
    c+='<div class="editorial-block"><h2 class="section-heading">'+h+'</h2>'+(swatches if kind=='swatches' else '')+paras(ps,'identity-copy')
    if kind=='matrix': c+='<figure class="graphic-diagram">'+diagram()+'<figcaption>'+item[3]+'</figcaption></figure>'
+   if len(item)>4: c+=item[4]
    c+='</div>'
   return page(k,lang,c+related(['projeto'],lang,k))
  if k in intro:
