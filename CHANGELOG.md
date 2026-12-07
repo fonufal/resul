@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Quebra de linha em nomes próprios
+- Desativadas a hifenização automática (inclusive WebKit) e a quebra arbitrária de palavras nos nomes da galeria, nos títulos de perfis e nos links de pesquisadores dos índices. Mantidos os tamanhos, a composição e as quebras naturais entre palavras. Acrescentada verificação de propriedades e geometria dos nomes à suíte Playwright. Suíte integral e Safari físico pendentes.
+
 ## 07.12.2026 · Retrato aprovado de Jo-Anne S. Ferreira
 - Composição assistida por IA a partir da fotografia fornecida pela pesquisadora, expressamente aprovada pela coordenação. WebP 800 × 1000, 4:5; mesmo arquivo nas galerias e perfis PT/ES/EN, alt trilíngue no perfil. Preservada a aparência cromática da versão aprovada, sem filtros posteriores. Arquivo de origem preservado; nenhuma afirmação de reconstrução fiel pixel a pixel. Validação estática pontual; conferência do Pages e suíte integral pendentes.
 

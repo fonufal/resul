@@ -3,6 +3,8 @@ const base=(process.argv[2]||'http://127.0.0.1:8377/resul/').replace(/\/?$/,'/')
 const engine=process.env.ENGINE||'chromium', impl=engine==='webkit'?webkit:chromium;
 const variants=[[320,568],[375,667],[390,844],[430,932],[568,320],[667,375],[844,390],[932,430],[768,1024],[1024,500],[1440,900],[1920,1080],[2560,1080],[1440,420]];
 const err=[],results={layout:[],functions:[],routes:0,assets:0};const assert=(b,s)=>{if(!b)err.push(s)};
+
+const checkNames=async(p,context)=>{const failures=await p.evaluate(()=>{const nodes=[...document.querySelectorAll('.directory .person .name,.page:has(.profile-grid) h1')].filter(e=>e.getClientRects().length);return nodes.flatMap(e=>{const s=getComputedStyle(e), issues=[];if(s.hyphens!=='none'||s.overflowWrap!=='normal'||s.wordBreak!=='normal')issues.push('wrapping rules');const walker=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;for(const m of n.textContent.matchAll(/\\S+/g)){const r=document.createRange();r.setStart(n,m.index);r.setEnd(n,m.index+m[0].length);const rects=[...r.getClientRects()].filter(q=>q.width>0);if(rects.length!==1||rects.some(q=>q.right>e.getBoundingClientRect().right+1||q.left<e.getBoundingClientRect().left-1))issues.push(m[0]);}}return issues.length?[e.textContent+': '+issues.join(', ')]:[];});});assert(!failures.length,'names '+context+' '+JSON.stringify(failures));};
 (async()=>{const b=await impl.launch({headless:true,...(engine==='chromium'?{executablePath:process.env.CHROMIUM,args:['--no-sandbox']}: {})});
 const loc=['pt','es','en'];
 for(const [width,height] of variants){
@@ -34,7 +36,7 @@ for(const [width,height] of variants){
  }
  }
  for(const route of ['projeto/','pesquisadores/','publicacoes/','dados/','formacao/','divulgacao/','noticias/','projeto/identidade/','pesquisadores/miguel/']){
-   await p.goto(base+'pt/'+route); const ok=await p.evaluate(()=>{let m=document.querySelector('main h1');return !!m&&m.getBoundingClientRect().height>0&&document.documentElement.scrollWidth<=document.documentElement.clientWidth+1});assert(ok,'visible, fits '+width+' '+route);
+   await p.goto(base+'pt/'+route); const ok=await p.evaluate(()=>{let m=document.querySelector('main h1');return !!m&&m.getBoundingClientRect().height>0&&document.documentElement.scrollWidth<=document.documentElement.clientWidth+1});assert(ok,'visible, fits '+width+' '+route);if(route==='pesquisadores/'||route.startsWith('pesquisadores/')){await p.evaluate(()=>document.fonts.ready);await checkNames(p,width+' pt '+route);}
  }
  await cx.close();
 }
@@ -44,7 +46,7 @@ for(const lang of loc){
  await p.goto(base+lang+'/pesquisadores/');await p.evaluate(()=>document.fonts.ready);
  assert(await p.locator('article h1').isVisible(),'directory '+lang);
  assert((await p.locator('article h1').textContent())===({pt:'Equipe',es:'Equipo',en:'Team'}[lang]),'team heading '+lang);
- const sources=await p.locator('.person').count();assert(sources===16,'directory count '+lang);
+ await checkNames(p,'desktop '+lang);const sources=await p.locator('.person').count();assert(sources===16,'directory count '+lang);
  await p.locator('#people-search').fill('toscano');assert(await p.locator('.person:visible').count()===1,'search '+lang);
  await p.locator('.person:visible').click();assert(await p.locator('.profile-sources a').count()===2,'profile links '+lang);
  assert(await p.locator('html').getAttribute('lang')===lang,'profile lang');

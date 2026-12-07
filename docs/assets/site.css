@@ -120,3 +120,15 @@ main > .static-view > .page{margin-top:clamp(8px,1vw,12px)}
  body:has(#home) .wordmark{font-size:32px}
  body:has(#home) .edition .languages{gap:6px}
 }
+
+/* Nomes próprios: nunca hifenizar nem quebrar palavras entre linhas. */
+.directory .person .name,
+.page:has(.profile-grid) h1,
+.indexlist a[href*="pesquisadores/"],
+#search-results a[href*="pesquisadores/"] {
+  -webkit-hyphens: none;
+  hyphens: none;
+  overflow-wrap: normal;
+  word-break: normal;
+  white-space: normal;
+}
