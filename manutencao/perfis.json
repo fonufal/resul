@@ -1,0 +1,58 @@
+{
+  "miguel": {
+    "institution": "https://fale.ufal.br/pesquisa/grupos/fonufal",
+    "orcid": "0000-0002-0866-0535"
+  },
+  "cleber": {
+    "institution": "https://www.ufpe.br/dep-letras/corpo-docente",
+    "orcid": "0000-0002-9340-9977"
+  },
+  "faraco": {
+    "institution": "https://ufpr.br/carlos-alberto-faraco-docente-aposentado-e-ex-reitor-recebe-o-titulo-de-professor-emerito-da-ufpr/",
+    "orcid": null
+  },
+  "francisco": {
+    "institution": "https://sigaa.ufpb.br/sigaa/public/docente/portal.jsf?siape=2349477",
+    "orcid": "0000-0001-5076-4488"
+  },
+  "cristina": {
+    "institution": "https://linguistica.fflch.usp.br/pos/orientadores/altman",
+    "orcid": "0000-0002-5121-4282"
+  },
+  "helcira": {
+    "institution": "https://somos.ufmg.br/professor/helcira-maria-rodrigues-de-lima",
+    "orcid": "0000-0002-1916-6591"
+  },
+  "raquel": {
+    "institution": "https://profletras.ufs.br/pagina/31824",
+    "orcid": "0000-0002-4972-4320"
+  },
+  "wagner": {
+    "institution": "https://atos.unila.edu.br/atos/portaria-n-ordm-558-2026-gr-24013",
+    "orcid": "0000-0003-0235-8025"
+  },
+  "vitale": {
+    "institution": "https://posgrado.filo.uba.ar/node/2678",
+    "orcid": "0000-0002-2746-4070"
+  },
+  "guillermo": {
+    "institution": "https://iflh.institutos.filo.uba.ar/guillermo-toscano-y-garc%C3%ADa",
+    "orcid": "0000-0001-6437-2768"
+  },
+  "alexia": {
+    "institution": "https://humanidades.uach.cl/academicos-instituto-de-linguistica-y-literatura-2/",
+    "orcid": null
+  },
+  "daniel": {
+    "institution": "https://postgrado.udec.cl/catalogo/academico/daniel-ignacio-pereira-pereira",
+    "orcid": "0000-0002-6737-5312"
+  },
+  "amparo": {
+    "institution": "https://fhce.edu.uy/investigador/amparo-fernandez/",
+    "orcid": "0000-0003-2185-2053"
+  },
+  "joanne": {
+    "institution": "https://uwischolar.sta.uwi.edu/scholar/9aa692db-b7da-384b-bb93-acb2666752bc",
+    "orcid": "0000-0001-5646-0901"
+  }
+}

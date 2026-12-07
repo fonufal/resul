@@ -1,0 +1,17 @@
+# Auditoria da implantação preliminar
+
+## Escopo e segurança
+O ZIP de origem foi conferido por CRC e SHA-256 `14840c02c950e84bca1f0ee45c63b34ea4f05e41f6550b1f5d6764b61fe49472`. Publicação somente dos arquivos revisados, mantendo fora do repositório o ZIP, imagens de prévia e rascunho Fenda 05. Nenhuma credencial, documento administrativo privado ou URL de aceite integra o site.
+
+## Conteúdo
+Proposta científica usada como fonte de equipe e eixos; confirmação da aprovação pela [lista oficial do CNPq](https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-02-2026/copy_of_ResultadoFinalChamada02_2026PepeMujica.pdf). Produtos são apresentados como previstos, sem números operacionais não confirmados, e a convocatória não é tratada como desembolso. A colaboração externa permanece separada. Diretório com 14 perfis e fontes institucionais; ORCIDs não verificados/ambíguos e retratos sem licença não publicados. As 12 referências da identidade permanecem; não há reprodução de acervos sem autorização. A cartela descreve decisões do projeto, não amostras colorimétricas.
+
+## Testes pré-publicação
+- 76 páginas; 975 referências locais resolvidas, sem recurso ausente ou ID duplicado. Parse JavaScript sem erro.
+- Chromium: 48 combinações da página principal (8 dimensões × 3 idiomas × 2 perspectivas); teste das rotas internas nas oito dimensões em português e fluxos de pesquisa, perfil e seletor de idioma nas três línguas. Abertura animada, foco inicial, preferências de movimento reduzido, conteúdo com JavaScript desativado e fontes locais testados por reprodução da navegação. A suíte também testa 75 rotas de idioma e seis URLs de raiz/recursos.
+- A paleta de leitura avaliada tem razões de contraste de 5,18:1 a 8,99:1 nos pares principais de texto/fundo. Não é certificação completa WCAG. Brotli/WOFF2 validados; tipografia representativa PT/ES/EN, não IPA completo.
+- MoMA/KADIST/Smithsonian com resposta restrita no caminho anterior; substituídos por fontes institucionais que responderam 200. Fundaj e Design Objective: referências indexadas, acesso irregular na coleta. Ausência de retratos não é falha de carregamento.
+- As dimensões móveis desta etapa são emulação, não iPhone físico. Ver PENDENCIAS.md.
+
+## Procedimento pós-publicação
+Rode `manutencao/testar.cjs` sobre `https://fonufal.github.io/resul/`, confira a execução do Pages e registre qualquer limitação observada de plataforma ou navegador. Não considere HTTP 200, por si só, evidência de renderização.

@@ -1,0 +1,8 @@
+# Histórico
+
+## Fenda 06 · publicação preliminar
+- Preservados matriz, composições desktop/móvel, navegação em duas perspectivas e páginas independentes nas três línguas.
+- Separados o catálogo editorial, fontes para perfis, referências, matriz, estilos e interações. Os materiais de trabalho e as prévias do ZIP ficaram fora do repositório.
+- Archivo/Alegreya locais em WOFF2 com OFL; fontes institucionais e ORCIDs confirmados adicionados; retratos não autorizados não incluídos.
+- Notícia ligada ao resultado oficial; distinção pública entre aprovação, liberação dos recursos e execução. Removidas quantificações e datas operacionais ainda não confirmadas.
+- Corrigida regra remanescente da navegação por fragmentos que ocultava o conteúdo das rotas internas abertas diretamente. Ajuste fino em desktop de pouca altura, sem editar os contornos da matriz.
