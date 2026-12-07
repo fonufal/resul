@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Genealogia visual de Fenda
+- Por solicitação da coordenação, reorientada a página de identidade nas três línguas para procedimentos gráficos observáveis: orientação, recorte, contraste, tipografia, variação e transformação. Distintas as referências editoriais e documentais e as afinidades formais de influências diretas não demonstradas. Preservados os 12 nomes, os 16 links, SVG, paleta, navegação e estilos. Catálogo e saídas atualizados em conjunto; paridade estática verificada, testes integrais de navegador pendentes. Nenhuma reprodução externa incorporada.
+
 ## 07.12.2026 · Revisão editorial da identidade gráfica
 - Revisão histórica, argumentativa e linguística aprovada para publicação; referências agrupadas por tema, descrição da matriz com quatro recortes, afinidades formais apresentadas como comparações, acesso aberto e links para obras/acervos. Catálogo dedicado `manutencao/identidade.json`, gerador e três páginas atualizados conjuntamente; SVG, paleta, estilos, rotas e navegação preservados. Nenhuma obra de terceiros reproduzida. Validação estática de paridade; execução integral do gerador e testes de navegador pendentes.
 
