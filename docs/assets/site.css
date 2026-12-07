@@ -46,3 +46,13 @@ main > .static-view > .page{margin-top:clamp(8px,1vw,12px)}
 
 /* Portraits share a monochrome, contrast-controlled treatment. */
 .profile-grid .bio h2+p+p{margin-top:.75em}
+
+/* Fenda portrait system — photograph unchanged; figure-ground and incision are layout. */
+.portrait--fenda{background:#F4F1E8;clip-path:none;aspect-ratio:4/5}
+.portrait--fenda::before{content:"";position:absolute;inset:0;z-index:0;background:#205C56;clip-path:polygon(33% 0,100% 0,100% 82%,76% 86%,58% 89%,0 94%,0 38%,33% 31%)}
+.portrait--fenda img{width:100%;height:100%;inset:0;object-fit:contain;object-position:center 10%;filter:grayscale(100%) brightness(.85) contrast(1.42);z-index:1}
+.portrait--fenda img.portrait-subject--masked{width:122%;height:auto;max-width:none;aspect-ratio:1/1;inset:2.5% auto auto -11%;object-fit:contain;clip-path:var(--portrait-mask)}
+.portrait--fenda::after{content:"";position:absolute;inset:0;z-index:2;background:#F4F1E8;clip-path:polygon(0 92%,28% 87%,42% 87.5%,58% 84%,75% 83%,100% 78%,100% 100%,0 100%);pointer-events:none}
+.portrait--fenda .portrait-accent{position:absolute;inset:0;z-index:3;background:#E9B83D;clip-path:polygon(32.5% 92%,58% 87%,75% 86%,100% 81.5%,100% 96.5%,32.5% 96.5%);pointer-events:none}
+.profile-grid .bio .profile-sources{font:600 15px/1.6 var(--font);margin-top:1.25em}
+.profile-grid .bio .profile-sources a{display:inline-block;text-underline-offset:.16em}

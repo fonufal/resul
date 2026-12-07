@@ -1,5 +1,9 @@
 # Histórico
 
+## 07.12.2026 · Sistema fotográfico Fenda e concisão dos perfis
+- Retrato de Miguel integrado à gramática da Fenda: fotografia existente recortada por máscara, composição em papel, verde e amarelo, sem reconstrução facial. Mesmo padrão para novos retratos.
+- Limites por idioma: 350 caracteres de biografia e 160 de participação, validados pelo gerador. Perfil de Miguel sintetizado e cinco links de atuação incorporados; ORCID preservado. Síntese do perfil de Eliete para atender ao limite de participação.
+
 ## 07.12.2026 · Ajuste fino do cabeçalho e perfil de Miguel Oliveira Jr.
 - Reduzido o respiro interno para 8–12 px, sem alterar a composição de entrada.
 - Incorporado retrato autorizado, em WebP monocromático, ao diretório e ao perfil nas três línguas. Regra geral de retratos: escala de cinza e contraste 1,18, preservando o recorte existente.
