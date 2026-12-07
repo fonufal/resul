@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Eliminar repetição do título Fenda
+- Suprimido o título introdutório redundante em PT/ES/EN; mantido o título da seção Fenda, a introdução e todos os demais conteúdos. Removido o tratamento tipográfico de destaque que incidia sobre o primeiro parágrafo da introdução. Catálogo, gerador, CSS e páginas sincronizados; validação estática pontual.
+
 ## 07.12.2026 · Fenda — apresentação do projeto gráfico
 - Redação autoral aprovada pela coordenação, organizada por decisões de design, em PT/ES/EN. Mantidas as 11 referências e os 15 endereços documentais; recuperadas as capas 11/12 e 9/10 de Savacou, os dois vermelhos e o princípio do acesso aberto. Demonstrações derivadas da matriz original (transformação desktop, contraforma ampliada, estudo cromático explicitamente identificado e espécimes Archivo/Alegreya); sem reproduções de terceiros. Catálogo, gerador e páginas sincronizados; validação estática de paridade e links preservados; execução integral e testes de navegador pendentes.
 

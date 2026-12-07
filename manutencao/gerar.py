@@ -164,7 +164,7 @@ def makecontent(k,lang):
   def paras(items,cl=''):
    return ''.join('<p'+(' class="'+cl+'"' if cl else '')+'>'+s+'</p>' for s in items)
   swatches='<div class="identity-swatches">'+''.join(f'<div style="background:{color};color:{fg}"><strong>{color}</strong></div>' for color,fg in [('#F4F1E8','#211e1b'),('#1C1B19','#fff'),('#C63B28','#fff'),('#A83426','#fff'),('#205C56','#fff'),('#2846A0','#fff'),('#E9B83D','#211e1b'),('#D8788D','#211e1b')])+'</div>'
-  c='<div class="read-grid"><aside class="meta">'+d['meta']+'</aside><div class="text"><p><strong>'+d['lead']+'</strong></p>'+paras(d['intro'])+'</div></div>'
+  c='<div class="read-grid"><aside class="meta">'+d['meta']+'</aside><div class="text">'+paras(d['intro'])+'</div></div>'
   for item in d['sections']:
    h,ps=item[:2]; kind=item[2] if len(item)>2 else None
    c+='<div class="editorial-block"><h2 class="section-heading">'+h+'</h2>'+(swatches if kind=='swatches' else '')+paras(ps,'identity-copy')
