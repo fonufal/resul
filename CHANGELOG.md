@@ -1,5 +1,9 @@
 # Histórico
 
+## 07.12.2026 · Respiro das páginas internas e diretório unificado
+- Margem responsiva entre a identificação e os campos cromáticos, sem alterar a entrada.
+- Diretório único com 15 participantes, incluindo Eliete Sampaio Farneda em ordem alfabética e com perfil próprio. Filtros cumulativos por nome, país de atuação e participação; atribuições permanecem nos perfis. Filiação atual de Eliete não presumida.
+
 ## 07.12.2026 · Fundamentação da identidade gráfica
 - Reescrita editorial em português, espanhol e inglês: problema científico, pesquisa cultural, construção da matriz, movimento, cor e tipografia, doze referências contextualizadas e aplicações futuras. Preservados grafismo, paleta, navegação e fontes de referência. Atualizado o gerador junto com as três páginas publicadas.
 
