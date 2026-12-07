@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Fundamentação da identidade gráfica
+- Reescrita editorial em português, espanhol e inglês: problema científico, pesquisa cultural, construção da matriz, movimento, cor e tipografia, doze referências contextualizadas e aplicações futuras. Preservados grafismo, paleta, navegação e fontes de referência. Atualizado o gerador junto com as três páginas publicadas.
+
 ## Fenda 06 · publicação preliminar
 - Preservados matriz, composições desktop/móvel, navegação em duas perspectivas e páginas independentes nas três línguas.
 - Separados o catálogo editorial, fontes para perfis, referências, matriz, estilos e interações. Os materiais de trabalho e as prévias do ZIP ficaram fora do repositório.
