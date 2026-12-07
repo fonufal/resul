@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Alicia Eugenia Carrizo
+- Inclusão solicitada pela coordenação no diretório unificado PT/ES/EN, em ordem alfabética, com perfil, busca e filtro de colaboração externa. Filiação e biografia verificadas nas páginas oficiais UBA/SAEL; sem retrato ou ORCID não confirmados. A inclusão pública não modifica a equipe formal originalmente submetida ao CNPq.
+
 ## 07.12.2026 · Fenda responsiva aprovada — retrato e paisagem
 - Recompostas as três formas com escala uniforme em duas matrizes móveis; preservados os contornos, paleta, tipografia Archivo, navegação e matriz desktop. Aplicação nas três línguas, com regras de entrada específicas para celulares horizontais. Aprovação expressa da coordenação, issue #3. Homologação física Safari/iPhone permanece pendente.
 

@@ -43,7 +43,7 @@ p.on('pageerror',e=>{err.push('JS '+e);console.error(e)});
 for(const lang of loc){
  await p.goto(base+lang+'/pesquisadores/');await p.evaluate(()=>document.fonts.ready);
  assert(await p.locator('article h1').isVisible(),'directory '+lang);
- const sources=await p.locator('.person').count();assert(sources===15,'directory count '+lang);
+ const sources=await p.locator('.person').count();assert(sources===16,'directory count '+lang);
  await p.locator('#people-search').fill('toscano');assert(await p.locator('.person:visible').count()===1,'search '+lang);
  await p.locator('.person:visible').click();assert(await p.locator('.profile-sources a').count()===2,'profile links '+lang);
  assert(await p.locator('html').getAttribute('lang')===lang,'profile lang');
@@ -53,8 +53,8 @@ for(const lang of loc){
 }
 await p.goto(base+'pt/');await p.keyboard.press('Tab');assert(await p.evaluate(()=>document.activeElement.classList.contains('skip')),'first tab skip');
 await p.locator('.access-projeto').click();await p.waitForURL(/projeto\/index.html$/);assert(await p.locator('h1').isVisible(),'animated nav');
-const nojs=await b.newContext({javaScriptEnabled:false});const q=await nojs.newPage();await q.goto(base+'pt/');assert(await q.locator('.access-projeto').isVisible(),'JS-off home');await q.goto(base+'pt/indice/');assert(await q.locator('.index-groups').isVisible(),'JS-off index');await q.goto(base+'pt/pesquisadores/');assert(await q.locator('.person:visible').count()===15,'JS-off directory');await nojs.close();
-const request=p.request; const routes=['','projeto/','pesquisadores/','noticias/','publicacoes/','dados/','formacao/','divulgacao/','indice/','projeto/identidade/','noticias/aprovacao-prosul/',...['francisco','daniel','helcira','wagner','joanne','raquel','vitale','alexia','amparo','cleber','guillermo','faraco','miguel','cristina','eliete'].map(k=>'pesquisadores/'+k+'/')];
+const nojs=await b.newContext({javaScriptEnabled:false});const q=await nojs.newPage();await q.goto(base+'pt/');assert(await q.locator('.access-projeto').isVisible(),'JS-off home');await q.goto(base+'pt/indice/');assert(await q.locator('.index-groups').isVisible(),'JS-off index');await q.goto(base+'pt/pesquisadores/');assert(await q.locator('.person:visible').count()===16,'JS-off directory');await nojs.close();
+const request=p.request; const routes=['','projeto/','pesquisadores/','noticias/','publicacoes/','dados/','formacao/','divulgacao/','indice/','projeto/identidade/','noticias/aprovacao-prosul/',...['francisco','daniel','helcira','wagner','joanne','raquel','vitale','alexia','amparo','cleber','guillermo','faraco','miguel','cristina','eliete','alicia'].map(k=>'pesquisadores/'+k+'/')];
 for(const lang of loc) for(const rr of routes){const res=await request.get(base+lang+'/'+rr);assert(res.ok(),'HTTP '+lang+'/'+rr);results.routes++;}
 for(const rr of ['','assets/site.css','assets/site.js','assets/fonts/archivo-variable.woff2','assets/fonts/alegreya-variable.woff2','assets/fonts/alegreya-italic-variable.woff2']){assert((await request.get(base+rr)).ok(),'asset '+rr);results.assets++;}
 await b.close();console.log(JSON.stringify({engine,base,results,errors:err},null,2));if(err.length)process.exitCode=1;

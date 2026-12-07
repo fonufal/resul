@@ -29,7 +29,8 @@ people=[
 ('wagner','Wagner Barros Teixeira','UNILA','Brasil','WT',tri('Articulação regional, cartografia curricular, políticas linguísticas, diversidade linguística e atividades formativas.','Articulación regional, cartografía curricular, políticas lingüísticas, diversidad lingüística y actividades formativas.','Regional coordination, curricular mapping, language policy, linguistic diversity and training activities.'))]
 # External collaborator is part of the same directory; affiliation not assumed.
 people.insert(6,('eliete','Eliete Sampaio Farneda','','Trinidad e Tobago','EF',tri("Colaboração externa no Eixo 3: português como língua de herança, políticas linguísticas, paisagem sociolinguística e articulação caribenha.","Colaboración externa en el Eje 3: portugués como lengua de herencia, políticas lingüísticas, paisaje sociolingüístico y articulación caribeña.","External collaboration in Axis 3: Portuguese as a heritage language, language policy, sociolinguistic landscape and Caribbean cooperation.")))
-def participation(id): return 'external' if id=='eliete' else 'team coordination' if id=='miguel' else 'team'
+people.insert(1,('alicia','Alicia Eugenia Carrizo','UBA','Argentina','AC',tri("Colaboração externa na rede, com participação na articulação institucional da SAEL.","Colaboración externa en la red, con participación en la articulación institucional de la SAEL.","External collaboration in the network, including institutional liaison with SAEL.")))
+def participation(id): return 'external' if id in ('eliete','alicia') else 'team coordination' if id=='miguel' else 'team'
 def person_location(id,inst,country,lang,separator):
  if id=='eliete': return tri("Trinidad e Tobago — contexto de pesquisa","Trinidad y Tobago — contexto de investigación","Trinidad and Tobago — research context")[lang]
  return inst+separator+ct[country][lang]

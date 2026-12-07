@@ -120,5 +120,38 @@
   "joanne": {
     "institution": "https://uwischolar.sta.uwi.edu/scholar/9aa692db-b7da-384b-bb93-acb2666752bc",
     "orcid": "0000-0001-5646-0901"
+  },
+  "alicia": {
+    "institution": "https://letras.filo.uba.ar/docentes/alicia-eugenia-carrizo",
+    "institution_url": "https://www.uba.ar/",
+    "bio": {
+      "pt": [
+        "Doutora em Linguística pela UBA, onde é professora. Pesquisa análise crítica do discurso, argumentação interacional e construção discursiva da violência. Preside a Sociedad Argentina de Estudios Lingüísticos (SAEL, 2025–2027)."
+      ],
+      "es": [
+        "Doctora en Lingüística por la UBA, donde es profesora. Investiga el análisis crítico del discurso, la argumentación interaccional y la construcción discursiva de la violencia. Preside la Sociedad Argentina de Estudios Lingüísticos (SAEL, 2025–2027)."
+      ],
+      "en": [
+        "PhD in Linguistics from UBA, where she teaches. Her research covers critical discourse analysis, interactional argumentation and the discursive construction of violence. She chairs the Sociedad Argentina de Estudios Lingüísticos (SAEL, 2025–2027)."
+      ]
+    },
+    "links": [
+      {
+        "url": "https://letras.filo.uba.ar/docentes/alicia-eugenia-carrizo",
+        "label": {
+          "pt": "Perfil institucional",
+          "es": "Perfil institucional",
+          "en": "Institutional profile"
+        }
+      },
+      {
+        "url": "https://sael.org.ar/autoridades/",
+        "label": {
+          "pt": "SAEL",
+          "es": "SAEL",
+          "en": "SAEL"
+        }
+      }
+    ]
   }
 }
