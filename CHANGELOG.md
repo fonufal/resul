@@ -1,5 +1,8 @@
 # Histórico
 
+## 07.12.2026 · Delimitação das referências da identidade
+- Retirada, por determinação da coordenação, a referência a New World Quarterly da página de identidade gráfica em PT/ES/EN, por não apresentar relação formal específica demonstrada com Fenda. Catálogo e páginas atualizados conjuntamente. Preservados os demais conteúdos e a composição gráfica. Validação estática pontual.
+
 ## 07.12.2026 · Genealogia visual de Fenda
 - Por solicitação da coordenação, reorientada a página de identidade nas três línguas para procedimentos gráficos observáveis: orientação, recorte, contraste, tipografia, variação e transformação. Distintas as referências editoriais e documentais e as afinidades formais de influências diretas não demonstradas. Preservados os 12 nomes, os 16 links, SVG, paleta, navegação e estilos. Catálogo e saídas atualizados em conjunto; paridade estática verificada, testes integrais de navegador pendentes. Nenhuma reprodução externa incorporada.
 
