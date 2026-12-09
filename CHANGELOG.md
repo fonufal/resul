@@ -1,5 +1,8 @@
 # Histórico
 
+## 09.12.2026 · Coordenação binacional do E3
+- Coordenação compartilhada UWI St. Augustine–UNILA, acordada entre Jo-Anne S. Ferreira, Wagner Barros Teixeira e a coordenação do RESUL. Atualizadas atribuições no Projeto, perfis e índices PT/ES/EN, preservando a composição e demais responsabilidades. Ratificação pelo Comitê Gestor prevista para o início da execução. Validação estática pontual; suíte integral de navegador pendente.
+
 ## 07.12.2026 · Eliminar repetição do título Fenda
 - Suprimido o título introdutório redundante em PT/ES/EN; mantido o título da seção Fenda, a introdução e todos os demais conteúdos. Removido o tratamento tipográfico de destaque que incidia sobre o primeiro parágrafo da introdução. Catálogo, gerador, CSS e páginas sincronizados; validação estática pontual.
 
