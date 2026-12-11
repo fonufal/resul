@@ -1,5 +1,8 @@
 # Histórico
 
+## 11.12.2026 · Substituição do retrato de Jo-Anne S. Ferreira
+- Nova composição assistida por IA a partir do retrato publicado, aprovada expressamente pela coordenação; enquadramento mais afastado e cunha amarela contida no campo creme, em consonância com o padrão da galeria. WebP 800 × 1000, mantendo o caminho comum aos perfis e galerias PT/ES/EN. Versão anterior preservada; implantação pública a confirmar.
+
 ## 11.12.2026 · Substituição do retrato de Cleber Ataíde
 - Composição assistida por IA a partir da fotografia fornecida, expressamente aprovada pela coordenação após rejeição do recorte anterior. PNG 800 × 1000, redimensionamento da imagem aprovada sem alteração adicional do enquadramento. Mantido o caminho do asset comum às galerias e perfis PT/ES/EN; original e versão anterior preservados. Validação do conteúdo no repositório; implantação pública a confirmar.
 
