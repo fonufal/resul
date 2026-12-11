@@ -70,8 +70,64 @@
     "institution_url": "https://ufal.br/"
   },
   "cleber": {
-    "institution": "https://www.ufpe.br/dep-letras/corpo-docente",
-    "orcid": "0000-0002-9340-9977"
+    "institution": "https://www.pgletras.com.br/docente/cleber-alves-de-ataide",
+    "orcid": "0000-0002-9340-9977",
+    "institution_url": "https://www.ufpe.br/",
+    "bio": {
+      "pt": [
+        "Professor de Linguística da UFPE, onde coordena o Programa de Pós-Graduação em Letras e o LeDoc. Atua com Tradições Discursivas, constituição e anotação de corpora e formação de pesquisadores, com interesse na circulação do conhecimento linguístico na América Latina."
+      ],
+      "es": [
+        "Profesor de Lingüística de la UFPE, donde coordina el Programa de Posgrado en Letras y el LeDoc. Trabaja en Tradiciones Discursivas, constitución y anotación de corpus y formación de investigadores, con interés en la circulación del conocimiento lingüístico en América Latina."
+      ],
+      "en": [
+        "Professor of Linguistics at UFPE, where he coordinates the Graduate Programme in Letters and LeDoc. His work focuses on Discourse Traditions, corpus compilation and annotation, and researcher training, with an interest in the circulation of linguistic knowledge in Latin America."
+      ]
+    },
+    "inline_links": true,
+    "links": [
+      {
+        "label": {
+          "pt": "UFPE",
+          "es": "UFPE",
+          "en": "UFPE"
+        },
+        "url": "https://www.ufpe.br/"
+      },
+      {
+        "label": {
+          "pt": "Programa de Pós-Graduação em Letras",
+          "es": "Programa de Posgrado en Letras",
+          "en": "Graduate Programme in Letters"
+        },
+        "url": "https://www.pgletras.com.br/docente/cleber-alves-de-ataide"
+      },
+      {
+        "label": {
+          "pt": "LeDoc",
+          "es": "LeDoc",
+          "en": "LeDoc"
+        },
+        "url": "http://www.ledoc.com.br/"
+      }
+    ],
+    "personal_url": "https://busca-cv-lattes.cnpq.br/curriculo/4301066659702331",
+    "personal_label": {
+      "pt": "Lattes",
+      "es": "Lattes",
+      "en": "Lattes"
+    },
+    "photo": "portraits/cleber-fenda.png",
+    "photo_alt": {
+      "pt": "Retrato em preto e branco de Cleber Ataíde.",
+      "es": "Retrato en blanco y negro de Cleber Ataíde.",
+      "en": "Black-and-white portrait of Cleber Ataíde."
+    },
+    "photo_credit": "Fotografia Cleber Ataíde.jpg fornecida pelo pesquisador em 10.12.2026 para publicação no RESUL. Original 347 × 590 px preservado. Máscara manual, conversão monocromática, contraste, ampliação e composição Fenda; sem geração ou reconstrução facial. PNG 800 × 1000.",
+    "photo_treatment": "fenda-approved",
+    "photo_width": 800,
+    "photo_height": 1000,
+    "group_source": "http://dgp.cnpq.br/dgp/espelhogrupo/1142444073697927"
   },
   "faraco": {
     "institution": "https://ufpr.br/carlos-alberto-faraco-docente-aposentado-e-ex-reitor-recebe-o-titulo-de-professor-emerito-da-ufpr/",

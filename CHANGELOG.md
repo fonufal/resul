@@ -1,5 +1,8 @@
 # Histórico
 
+## 11.12.2026 · Perfil de Cleber Ataíde
+- Nome de apresentação, biografia e participação fornecidos pelo pesquisador; atualização PT/ES/EN, links institucionais, LeDoc, Lattes e ORCID. Retrato autorizado: máscara manual, ampliação, monocromia e composição Fenda (PNG 800 × 1000), sem reconstrução facial. Fonte, galeria, perfil e índices sincronizados. Validação estática pontual; execução integral do gerador e testes de navegador pendentes neste ambiente.
+
 ## 11.12.2026 · Correção do retrato de Faraco
 - Substituída a versão anterior pela composição assistida por IA aprovada expressamente pela coordenação após correção da sombra no contorno da camisa branca. WebP 800 × 1000, preservado o enquadramento aprovado; original e primeira derivação arquivados. Mantido o caminho do asset utilizado nas galerias e perfis PT/ES/EN. Validação de conteúdo no repositório; implantação pública a confirmar.
 
