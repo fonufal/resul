@@ -1,5 +1,8 @@
 # Histórico
 
+## 11.12.2026 · Correção do retrato de Faraco
+- Substituída a versão anterior pela composição assistida por IA aprovada expressamente pela coordenação após correção da sombra no contorno da camisa branca. WebP 800 × 1000, preservado o enquadramento aprovado; original e primeira derivação arquivados. Mantido o caminho do asset utilizado nas galerias e perfis PT/ES/EN. Validação de conteúdo no repositório; implantação pública a confirmar.
+
 ## 11.12.2026 · Faraco e proporcionalidade dos retratos
 - Dados e foto de Carlos Alberto Faraco fornecidos pelo pesquisador; bio trilíngue, filiação, HGEL, ORCID confirmado em publicações da Revista Letras (UFPR), função editorial preservada. Retrato Fenda 800 × 1000, máscara/GrabCut, extensão inferior da camisa, sem reconstrução facial; original preservado. Pendência de ORCID encerrada. Versão mais afastada de Wagner aprovada pela coordenação substitui o asset anterior no mesmo caminho; intervenção assistida por IA e composição aprovada preservada. Regra permanente: comparar escala com Miguel e Francisco Eduardo, ampliar apenas periferia necessária. Catálogo, galeria, perfil e índices PT/ES/EN sincronizados. Validação estática pontual; suíte integral e implantação pública pendentes.
 
