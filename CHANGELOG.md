@@ -1,5 +1,8 @@
 # Histórico
 
+## 11.12.2026 · Substituição do retrato de Alexia Guerra Rivera
+- Composição assistida por IA com referência à fotografia original, aprovada expressamente pela coordenação, com enquadramento mais afastado para harmonizar a escala da galeria. WebP 800 × 1000 sem perdas após redimensionamento; mantido o caminho comum aos perfis e galerias PT/ES/EN. Original e versão anterior preservados; implantação pública a confirmar.
+
 ## 11.12.2026 · Substituição do retrato de Jo-Anne S. Ferreira
 - Nova composição assistida por IA a partir do retrato publicado, aprovada expressamente pela coordenação; enquadramento mais afastado e cunha amarela contida no campo creme, em consonância com o padrão da galeria. WebP 800 × 1000, mantendo o caminho comum aos perfis e galerias PT/ES/EN. Versão anterior preservada; implantação pública a confirmar.
 
