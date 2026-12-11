@@ -1,5 +1,8 @@
 # Histórico
 
+## 11.12.2026 · Faraco e proporcionalidade dos retratos
+- Dados e foto de Carlos Alberto Faraco fornecidos pelo pesquisador; bio trilíngue, filiação, HGEL, ORCID confirmado em publicações da Revista Letras (UFPR), função editorial preservada. Retrato Fenda 800 × 1000, máscara/GrabCut, extensão inferior da camisa, sem reconstrução facial; original preservado. Pendência de ORCID encerrada. Versão mais afastada de Wagner aprovada pela coordenação substitui o asset anterior no mesmo caminho; intervenção assistida por IA e composição aprovada preservada. Regra permanente: comparar escala com Miguel e Francisco Eduardo, ampliar apenas periferia necessária. Catálogo, galeria, perfil e índices PT/ES/EN sincronizados. Validação estática pontual; suíte integral e implantação pública pendentes.
+
 ## 11.12.2026 · Perfil de Wagner Barros Teixeira
 - Biografia fornecida pela coordenação, sintetizada em PT/ES/EN dentro do limite editorial; filiações e ORCID preservado, coordenação compartilhada do E3 inalterada. Fonte de perfis, páginas individuais e índices de busca sincronizados. Retrato fornecido pela coordenação, recorte de fundo por máscara e GrabCut e composição Fenda monocromática, 800 × 1000, sem reconstrução facial, paleta oficial; original preservado. Mesmo asset nas galerias e nos perfis nas três línguas. Validação estática pontual; gerador, suíte integral e implantação pública não verificados neste ambiente.
 

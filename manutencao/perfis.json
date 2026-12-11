@@ -75,7 +75,56 @@
   },
   "faraco": {
     "institution": "https://ufpr.br/carlos-alberto-faraco-docente-aposentado-e-ex-reitor-recebe-o-titulo-de-professor-emerito-da-ufpr/",
-    "orcid": null
+    "orcid": "0000-0001-5509-9560",
+    "institution_url": "https://www.ufpr.br/",
+    "bio": {
+      "pt": [
+        "Professor emérito da UFPR e professor colaborador do Programa de Pós-Graduação em Letras da mesma universidade. Pesquisador do HGEL – Historiografia, Gramática e Ensino de Línguas (UFPB/CNPq). Atua em historiografia linguística, linguística aplicada, políticas linguísticas e filosofia da linguagem."
+      ],
+      "es": [
+        "Profesor emérito de la UFPR y profesor colaborador del Programa de Posgrado en Letras de esa universidad. Investigador del HGEL – Historiografia, Gramática e Ensino de Línguas (UFPB/CNPq). Trabaja en historiografía lingüística, lingüística aplicada, políticas lingüísticas y filosofía del lenguaje."
+      ],
+      "en": [
+        "Emeritus Professor at UFPR and collaborating professor in its Graduate Programme in Letters. Researcher in HGEL – Historiografia, Gramática e Ensino de Línguas (UFPB/CNPq). His research covers linguistic historiography, applied linguistics, language policy and philosophy of language."
+      ]
+    },
+    "inline_links": true,
+    "links": [
+      {
+        "label": {
+          "pt": "UFPR",
+          "es": "UFPR",
+          "en": "UFPR"
+        },
+        "url": "https://www.ufpr.br/"
+      },
+      {
+        "label": {
+          "pt": "HGEL",
+          "es": "HGEL",
+          "en": "HGEL"
+        },
+        "url": "https://hgel.com.br"
+      },
+      {
+        "label": {
+          "pt": "UFPB",
+          "es": "UFPB",
+          "en": "UFPB"
+        },
+        "url": "https://www.ufpb.br/"
+      }
+    ],
+    "photo": "portraits/faraco-fenda.webp",
+    "photo_alt": {
+      "pt": "Retrato em preto e branco de Carlos Alberto Faraco.",
+      "es": "Retrato en blanco y negro de Carlos Alberto Faraco.",
+      "en": "Black-and-white portrait of Carlos Alberto Faraco."
+    },
+    "photo_credit": "Fotografia CAFaraco.jpg (3341 × 2226), fornecida pelo pesquisador em 11.12.2026 para publicação no RESUL. Máscara de fundo refinada com GrabCut, monocromia, ajuste de contraste e composição Fenda. Extensão vertical restrita à parte inferior da camisa, abaixo dos ombros, sem reconstrução facial. WebP 800 × 1000 sem perdas.",
+    "photo_treatment": "fenda-approved",
+    "photo_width": 800,
+    "photo_height": 1000
   },
   "francisco": {
     "institution": "https://sigaa.ufpb.br/sigaa/public/docente/portal.jsf?siape=2349477",
@@ -182,7 +231,7 @@
       "es": "Retrato en blanco y negro de Wagner Barros Teixeira.",
       "en": "Black-and-white portrait of Wagner Barros Teixeira."
     },
-    "photo_credit": "Fotografia fornecida pela coordenação em 11.12.2026 para o perfil do RESUL. Recorte do fundo com máscara e GrabCut, ajuste de escala e contraste monocromático, composição Fenda nas cores oficiais; nenhuma reconstrução facial. Original 1022 × 1363 preservado; derivação WebP 800 × 1000 sem perdas.",
+    "photo_credit": "Fotografia original fornecida pela coordenação em 11.12.2026. Segunda composição assistida por IA, com escala reduzida e expansão periférica, aprovada expressamente por Miguel em 11.12.2026. Conversão para WebP 800 × 1000 sem perdas; aparência cromática aprovada preservada, sem afirmar fidelidade pixel a pixel à fotografia original.",
     "photo_treatment": "fenda-approved",
     "photo_width": 800,
     "photo_height": 1000
