@@ -1,5 +1,8 @@
 # Histórico
 
+## 11.12.2026 · Substituição do retrato de Cleber Ataíde
+- Composição assistida por IA a partir da fotografia fornecida, expressamente aprovada pela coordenação após rejeição do recorte anterior. PNG 800 × 1000, redimensionamento da imagem aprovada sem alteração adicional do enquadramento. Mantido o caminho do asset comum às galerias e perfis PT/ES/EN; original e versão anterior preservados. Validação do conteúdo no repositório; implantação pública a confirmar.
+
 ## 11.12.2026 · Perfil de Cleber Ataíde
 - Nome de apresentação, biografia e participação fornecidos pelo pesquisador; atualização PT/ES/EN, links institucionais, LeDoc, Lattes e ORCID. Retrato autorizado: máscara manual, ampliação, monocromia e composição Fenda (PNG 800 × 1000), sem reconstrução facial. Fonte, galeria, perfil e índices sincronizados. Validação estática pontual; execução integral do gerador e testes de navegador pendentes neste ambiente.
 
