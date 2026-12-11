@@ -1,5 +1,8 @@
 # Histórico
 
+## 11.12.2026 · Perfil de Wagner Barros Teixeira
+- Biografia fornecida pela coordenação, sintetizada em PT/ES/EN dentro do limite editorial; filiações e ORCID preservado, coordenação compartilhada do E3 inalterada. Fonte de perfis, páginas individuais e índices de busca sincronizados. Retrato recebido, ainda não publicado: aguarda composição e verificação Fenda sem reconstrução facial. Validação estática pontual; gerador, suíte integral e implantação pública não verificados neste ambiente.
+
 ## 09.12.2026 · Coordenação binacional do E3
 - Coordenação compartilhada UWI St. Augustine–UNILA, acordada entre Jo-Anne S. Ferreira, Wagner Barros Teixeira e a coordenação do RESUL. Atualizadas atribuições no Projeto, perfis e índices PT/ES/EN, preservando a composição e demais responsabilidades. Ratificação pelo Comitê Gestor prevista para o início da execução. Validação estática pontual; suíte integral de navegador pendente.
 

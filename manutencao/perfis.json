@@ -136,7 +136,46 @@
   },
   "wagner": {
     "institution": "https://atos.unila.edu.br/atos/portaria-n-ordm-558-2026-gr-24013",
-    "orcid": "0000-0003-0235-8025"
+    "orcid": "0000-0003-0235-8025",
+    "institution_url": "https://portal.unila.edu.br/",
+    "bio": {
+      "pt": [
+        "Doutor em Letras Neolatinas pela UFRJ, professor associado da UNILA e docente do Programa de Pós-Graduação em Letras da UFAM. Coordena o Observatório do Ensino de Línguas e pesquisa políticas linguísticas, ensino de línguas, formação docente e avaliação, com atuação na América Latina e no Caribe."
+      ],
+      "es": [
+        "Doctor en Letras Neolatinas por la UFRJ, profesor asociado de la UNILA y docente del Programa de Posgrado en Letras de la UFAM. Coordina el Observatorio de la Enseñanza de Lenguas e investiga políticas lingüísticas, enseñanza de lenguas, formación docente y evaluación, con actuación en América Latina y el Caribe."
+      ],
+      "en": [
+        "PhD in Neo-Latin Languages and Literatures from UFRJ, Associate Professor at UNILA and faculty member of the Graduate Programme in Letters at UFAM. He leads the Language Teaching Observatory and researches language policy, language teaching, teacher education and assessment in Latin America and the Caribbean."
+      ]
+    },
+    "inline_links": true,
+    "links": [
+      {
+        "label": {
+          "pt": "UNILA",
+          "es": "UNILA",
+          "en": "UNILA"
+        },
+        "url": "https://portal.unila.edu.br/"
+      },
+      {
+        "label": {
+          "pt": "UFAM",
+          "es": "UFAM",
+          "en": "UFAM"
+        },
+        "url": "https://ufam.edu.br/"
+      },
+      {
+        "label": {
+          "pt": "UFRJ",
+          "es": "UFRJ",
+          "en": "UFRJ"
+        },
+        "url": "https://ufrj.br/"
+      }
+    ]
   },
   "vitale": {
     "institution": "https://posgrado.filo.uba.ar/node/2678",
