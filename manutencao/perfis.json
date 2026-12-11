@@ -175,7 +175,17 @@
         },
         "url": "https://ufrj.br/"
       }
-    ]
+    ],
+    "photo": "portraits/wagner-fenda.webp",
+    "photo_alt": {
+      "pt": "Retrato em preto e branco de Wagner Barros Teixeira.",
+      "es": "Retrato en blanco y negro de Wagner Barros Teixeira.",
+      "en": "Black-and-white portrait of Wagner Barros Teixeira."
+    },
+    "photo_credit": "Fotografia fornecida pela coordenação em 11.12.2026 para o perfil do RESUL. Recorte do fundo com máscara e GrabCut, ajuste de escala e contraste monocromático, composição Fenda nas cores oficiais; nenhuma reconstrução facial. Original 1022 × 1363 preservado; derivação WebP 800 × 1000 sem perdas.",
+    "photo_treatment": "fenda-approved",
+    "photo_width": 800,
+    "photo_height": 1000
   },
   "vitale": {
     "institution": "https://posgrado.filo.uba.ar/node/2678",
