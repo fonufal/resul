@@ -1,5 +1,8 @@
 # Histórico
 
+## 13.12.2026 · Retrato de Eliete Sampaio Farneda
+- Versão individual expressamente aprovada pela coordenação, preservada sem novo retoque ou normalização cromática; cópia WebP 800 × 1000 sem perdas, redimensionada da composição entregue. Exceção individual ao PROT-WEB-01, sem alteração da matriz ou da norma. Catálogo, galerias e perfis PT/ES/EN sincronizados. Implantação pública a verificar.
+
 ## 13.12.2026 · Perfil de Eliete Sampaio Farneda
 - Biografia, condição de pesquisadora independente e ORCID fornecidos pela colaboradora; fonte e páginas PT/ES/EN sincronizadas. Mantido o contexto de pesquisa em Trinidad e Tobago e explicitada a atuação profissional nos EUA, sem inferir vínculo institucional formal. Fotografia recebida; composição Fenda pendente de aprovação gráfica.
 

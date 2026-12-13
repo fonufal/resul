@@ -474,6 +474,16 @@
           "en": "Doctoral thesis (USP)"
         }
       }
-    ]
+    ],
+    "photo": "portraits/eliete-fenda.webp",
+    "photo_alt": {
+      "pt": "Retrato em preto e branco de Eliete Sampaio Farneda.",
+      "es": "Retrato en blanco y negro de Eliete Sampaio Farneda.",
+      "en": "Black-and-white portrait of Eliete Sampaio Farneda."
+    },
+    "photo_credit": "Fotografia fornecida por Eliete Sampaio Farneda para publicação no RESUL em 13.12.2026. Composição assistida por IA selecionada e expressamente aprovada pela coordenação em 13.12.2026; derivado web 800 × 1000 sem perdas, sem retoque adicional. Aprovação individual não implica conformidade integral com PROT-WEB-01.",
+    "photo_treatment": "fenda-approved",
+    "photo_width": 800,
+    "photo_height": 1000
   }
 }
