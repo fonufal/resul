@@ -1,5 +1,8 @@
 # Histórico
 
+## 13.12.2026 · Perfil de Eliete Sampaio Farneda
+- Biografia, condição de pesquisadora independente e ORCID fornecidos pela colaboradora; fonte e páginas PT/ES/EN sincronizadas. Mantido o contexto de pesquisa em Trinidad e Tobago e explicitada a atuação profissional nos EUA, sem inferir vínculo institucional formal. Fotografia recebida; composição Fenda pendente de aprovação gráfica.
+
 ## 11.12.2026 · Normalização da série de retratos Fenda
 - Auditoria dos sete retratos ativos da galeria. Miguel e Francisco Eduardo preservados integralmente. Normalizados Alexia, Cleber, Faraco, Jo-Anne e Wagner a partir dos arquivos aprovados, sem nova geração facial: campos cromáticos planos nos valores oficiais, divisão vertical e diagonal/cunha segundo coordenadas da matriz canônica. Cleber ampliado em 8% e recentralizado; Jo-Anne elevada em 45 px; acomodação restrita à roupa na região inferior quando necessária para alinhar a diagonal. Faraco corrigido junto à margem esquerda. Arquivos 800 × 1000, caminhos públicos mantidos; versões anteriores preservadas. Amostragem RGB e comparação visual lado a lado concluídas; implantação pública a confirmar.
 

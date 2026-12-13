@@ -32,7 +32,7 @@ people.insert(6,('eliete','Eliete Sampaio Farneda','','Trinidad e Tobago','EF',t
 people.insert(1,('alicia','Alicia Eugenia Carrizo','UBA','Argentina','AC',tri("Colaboração externa na rede, com participação na articulação institucional da SAEL.","Colaboración externa en la red, con participación en la articulación institucional de la SAEL.","External collaboration in the network, including institutional liaison with SAEL.")))
 def participation(id): return 'external' if id in ('eliete','alicia') else 'team coordination' if id=='miguel' else 'team'
 def person_location(id,inst,country,lang,separator):
- if id=='eliete': return tri("Trinidad e Tobago — contexto de pesquisa","Trinidad y Tobago — contexto de investigación","Trinidad and Tobago — research context")[lang]
+ if id=='eliete': return tri("Pesquisadora independente · Trinidad e Tobago (contexto de pesquisa)","Investigadora independiente · Trinidad y Tobago (contexto de investigación)","Independent scholar · Trinidad and Tobago (research context)")[lang]
  return inst+separator+ct[country][lang]
 profiles=json.loads((source_dir/'perfis.json').read_text())
 # Limites editoriais, por idioma, em caracteres Unicode incluindo espaços.
@@ -44,7 +44,6 @@ for person_id, person_name, _, _, _, participation_text in people:
   if len(bio_text)>BIO_LIMIT: raise ValueError(f'Perfil {person_name} ({lang_key}): biografia excede {BIO_LIMIT} caracteres')
   if len(participation_text[lang_key])>ROLE_LIMIT: raise ValueError(f'Perfil {person_name} ({lang_key}): participação excede {ROLE_LIMIT} caracteres')
 def profile_links(id,lang):
- if id=='eliete': return '<p class="profile-sources"><a href="https://teses.usp.br/teses/disponiveis/8/8142/tde-25032025-083615/pt-br.html">'+E(tri("Tese de doutorado (USP)","Tesis doctoral (USP)","Doctoral thesis (USP)")[lang])+'</a></p>'
  p=profiles[id]
  if p.get('inline_links'):
   links=[]

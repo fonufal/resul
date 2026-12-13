@@ -451,5 +451,29 @@
         }
       }
     ]
+  },
+  "eliete": {
+    "bio": {
+      "pt": [
+        "Doutora em Filologia e Língua Portuguesa pela USP, atua no ensino de português e cultura brasileira junto ao National Foreign Affairs Training Center (NFATC), nos EUA. Pesquisa sociolinguística, paisagem linguística, línguas de herança, memória linguística e cultural e preservação de línguas em contextos diaspóricos."
+      ],
+      "es": [
+        "Doctora en Filología y Lengua Portuguesa por la USP, enseña portugués y cultura brasileña en el National Foreign Affairs Training Center (NFATC), en EE. UU. Investiga sociolingüística, paisaje lingüístico, lenguas de herencia, memoria lingüística y cultural y preservación de lenguas en contextos diaspóricos."
+      ],
+      "en": [
+        "PhD in Philology and Portuguese Language from USP. Teaches Portuguese and Brazilian culture at the National Foreign Affairs Training Center (NFATC) in the US. Her research focuses on sociolinguistics, linguistic landscapes, heritage languages, linguistic and cultural memory, and language preservation in diasporic contexts."
+      ]
+    },
+    "orcid": "0000-0002-5635-4401",
+    "links": [
+      {
+        "url": "https://teses.usp.br/teses/disponiveis/8/8142/tde-25032025-083615/pt-br.html",
+        "label": {
+          "pt": "Tese de doutorado (USP)",
+          "es": "Tesis doctoral (USP)",
+          "en": "Doctoral thesis (USP)"
+        }
+      }
+    ]
   }
 }
