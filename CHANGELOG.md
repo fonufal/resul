@@ -1,5 +1,8 @@
 # Histórico
 
+## 23.12.2026 · Materiais oficiais de identidade visual
+- Manual aprovado e kit oficial disponibilizados em `docs/assets/identidade/`, com links discretos na página Identidade gráfica PT/ES/EN. Fenda permanece como linguagem gráfica complementar; a definição das coleções gráficas permanece em aberto. Sem alteração da navegação, CSS, marca ou retratos.
+
 ## 23.12.2026 · Retrato de Helcira Maria Rodrigues de Lima
 - Composição Fenda aprovada expressamente pela coordenação; máscara manual sobre a fotografia original, monocromia, transformação isotrópica e matriz canônica em camadas. WebP 800 × 1000 sem perdas, cores oficiais exatas. Arquivo aprovado incorporado integralmente; catálogo e galerias/perfis PT/ES/EN sincronizados. Gerador executado; implantação pública a verificar.
 
