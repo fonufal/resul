@@ -132,3 +132,10 @@ main > .static-view > .page{margin-top:clamp(8px,1vw,12px)}
   word-break: normal;
   white-space: normal;
 }
+
+/* Assinatura vetorial oficial do RESUL. O texto mantém somente as dimensões
+   intrínsecas do elo original; a posição do cabeçalho e seus breakpoints não mudam. */
+.mast .wordmark{position:relative}
+.mast .wordmark > span,.mast .wordmark > i{visibility:hidden}
+.mast .wordmark::after{content:"";position:absolute;inset:0;background:url("identidade/RESUL_logotipo_web.svg") left center / contain no-repeat;pointer-events:none}
+@media(forced-colors:active){.mast .wordmark > span,.mast .wordmark > i{visibility:visible}.mast .wordmark::after{display:none}}

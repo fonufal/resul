@@ -1,5 +1,8 @@
 # Histórico
 
+## 23.12.2026 · Logotipo institucional
+- Aplicada a assinatura vetorial oficial no cabeçalho comum, preservando as dimensões intrínsecas do elo, a disposição, os pontos de quebra, a acessibilidade e a estrutura HTML original. O SVG de tela conserva toda a geometria da marca aprovada, alterando somente a área de visualização. Nenhuma alteração na matriz Fenda, na navegação ou nos retratos.
+
 ## 23.12.2026 · Materiais oficiais de identidade visual
 - Manual aprovado e kit oficial disponibilizados em `docs/assets/identidade/`, com links discretos na página Identidade gráfica PT/ES/EN. Fenda permanece como linguagem gráfica complementar; a definição das coleções gráficas permanece em aberto. Sem alteração da navegação, CSS, marca ou retratos.
 
