@@ -1,5 +1,8 @@
 # Histórico
 
+## 23.12.2026 · Retrato de Helcira Maria Rodrigues de Lima
+- Composição Fenda aprovada expressamente pela coordenação; máscara manual sobre a fotografia original, monocromia, transformação isotrópica e matriz canônica em camadas. WebP 800 × 1000 sem perdas, cores oficiais exatas. Arquivo aprovado incorporado integralmente; catálogo e galerias/perfis PT/ES/EN sincronizados. Gerador executado; implantação pública a verificar.
+
 ## 23.12.2026 · Perfil de Helcira Maria Rodrigues de Lima
 - Biografia atualizada conforme informações enviadas pela pesquisadora em 22/12: professora titular da FALE/UFMG, produtividade CNPq, RETORAR e SBR; síntese PT/ES/EN dentro dos limites; Lattes e ORCID; participação E2/E3 preservada. Fotografia recebida, tratamento Fenda e aprovação visual pendentes. Gerador executado; perfis e entradas de busca sincronizados, sem alterações em outros perfis. Implantação pública a verificar.
 

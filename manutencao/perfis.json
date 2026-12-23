@@ -270,7 +270,17 @@
       "pt": "Lattes",
       "es": "Lattes",
       "en": "Lattes"
-    }
+    },
+    "photo": "portraits/helcira-fenda.webp",
+    "photo_alt": {
+      "pt": "Retrato em preto e branco de Helcira Maria Rodrigues de Lima.",
+      "es": "Retrato en blanco y negro de Helcira Maria Rodrigues de Lima.",
+      "en": "Black-and-white portrait of Helcira Maria Rodrigues de Lima."
+    },
+    "photo_credit": "Fotografia fornecida pela pesquisadora em 22.12.2026 para publicação no RESUL. Tratamento fotográfico não generativo: máscara vetorial manual, monocromia, redimensionamento isotrópico e composição gráfica em camadas segundo a matriz Fenda oficial; sem reconstrução facial. Prévia aprovada expressamente pela coordenação em 23.12.2026; arquivo integral WebP sem perdas, 800 × 1000 px.",
+    "photo_treatment": "fenda-approved",
+    "photo_width": 800,
+    "photo_height": 1000
   },
   "raquel": {
     "institution": "https://profletras.ufs.br/pagina/31824",
