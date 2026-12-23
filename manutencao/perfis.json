@@ -233,7 +233,44 @@
   },
   "helcira": {
     "institution": "https://somos.ufmg.br/professor/helcira-maria-rodrigues-de-lima",
-    "orcid": "0000-0002-1916-6591"
+    "orcid": "0000-0002-1916-6591",
+    "institution_url": "https://www.ufmg.br/",
+    "bio": {
+      "pt": [
+        "Professora titular de Linguística do Texto e do Discurso da FALE/UFMG, onde atua na graduação e na pós-graduação. Bolsista de produtividade do CNPq e cocoordenadora do RETORAR (Retórica e Argumentação). Foi presidente da Sociedade Brasileira de Retórica (2016–2018), da qual é sócia honorária."
+      ],
+      "es": [
+        "Catedrática de Lingüística del Texto y del Discurso en la FALE/UFMG, donde enseña en grado y posgrado. Becaria de productividad del CNPq y cocoordinadora de RETORAR (Retórica y Argumentación). Presidió la Sociedad Brasileña de Retórica (2016–2018), de la que es socia honoraria."
+      ],
+      "en": [
+        "Full Professor of Text and Discourse Linguistics at FALE/UFMG, where she teaches undergraduate and postgraduate courses. CNPq research productivity fellow and co-coordinator of RETORAR (Rhetoric and Argumentation). Former president (2016–2018) and honorary member of the Brazilian Society of Rhetoric."
+      ]
+    },
+    "inline_links": true,
+    "links": [
+      {
+        "label": {
+          "pt": "UFMG",
+          "es": "UFMG",
+          "en": "UFMG"
+        },
+        "url": "https://www.ufmg.br/"
+      },
+      {
+        "label": {
+          "pt": "RETORAR",
+          "es": "RETORAR",
+          "en": "RETORAR"
+        },
+        "url": "http://www.letras.ufmg.br/retorar/"
+      }
+    ],
+    "personal_url": "http://lattes.cnpq.br/2109410145220432",
+    "personal_label": {
+      "pt": "Lattes",
+      "es": "Lattes",
+      "en": "Lattes"
+    }
   },
   "raquel": {
     "institution": "https://profletras.ufs.br/pagina/31824",

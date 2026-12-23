@@ -1,5 +1,8 @@
 # Histórico
 
+## 23.12.2026 · Perfil de Helcira Maria Rodrigues de Lima
+- Biografia atualizada conforme informações enviadas pela pesquisadora em 22/12: professora titular da FALE/UFMG, produtividade CNPq, RETORAR e SBR; síntese PT/ES/EN dentro dos limites; Lattes e ORCID; participação E2/E3 preservada. Fotografia recebida, tratamento Fenda e aprovação visual pendentes. Gerador executado; perfis e entradas de busca sincronizados, sem alterações em outros perfis. Implantação pública a verificar.
+
 ## 13.12.2026 · Retrato de Eliete Sampaio Farneda
 - Versão individual expressamente aprovada pela coordenação, preservada sem novo retoque ou normalização cromática; cópia WebP 800 × 1000 sem perdas, redimensionada da composição entregue. Exceção individual ao PROT-WEB-01, sem alteração da matriz ou da norma. Catálogo, galerias e perfis PT/ES/EN sincronizados. Implantação pública a verificar.
 
